@@ -6,3 +6,9 @@ e6d705fbcf6e66ee20876b2fe3a70d2ebe420a2345a64028249113d19097e880  corre_fisico.s
 # --- enmienda 1 ---
 b30ff73ee43d318552d68bab5e79edd3047e1b210d85ab0e5583d79edd570230  ../../instrument/reader2/macro/lvs_masa.sh
 # sellado 2026-11-29 08:13:37 EST, antes de ejecutarlo
+# --- paso 2 (electrico) ---
+88f881e1177c9f3e03273bcfe7001fd02f727fbc5542714db5c990022fec4b74  gen29.py
+685bff36c3dac6053022781d8c8636d167a243ffc093be787c7ac739d68b2ca9  analiza29.py
+e9afd96d3d0090debd04f7843792c179b3b210d98cc03babcc6515b92143c759  corre.sh
+5856f97b928e678d429995332a7825daf73cb891f0c1b4bb7c169a384f30765a  ext/r2mflat.pex.spice
+# sellado 2026-11-29 08:18:47 EST, antes de lanzar la tanda. Humo declarado: un deck fuera de lista (humo/, rango alto, 2 uA, tt 27): salida 0, 18 flancos a las tres alturas, periodo 101,8 ns. No se ha corrido ningun deck de la lista.
