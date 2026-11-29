@@ -1,0 +1,310 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+Warning: sky130_fd_pr__model__parasitic__diode_ps2nw: IKR too small - model effect disabled!
+Warning: sky130_fd_pr__diode_pd2nw_05v5: IKR too small - model effect disabled!
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * misfit-29: macro (lector 2 + matriz xc20w) extraido, rango bajo, caso oos, i = 3.1623e-09 a, ff 85 c, puesto 1 sin seleccionar
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 85.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00 Reference value :  1.46384e-06 Reference value :  2.00063e-06 Reference value :  2.00100e-06 Reference value :  2.00230e-06 Reference value :  3.61643e-06 Reference value :  6.51643e-06 Reference value :  9.31643e-06 Reference value :  1.21164e-05 Reference value :  1.50164e-05 Reference value :  1.78164e-05 Reference value :  2.06164e-05 Reference value :  2.35164e-05 Reference value :  2.64164e-05 Reference value :  2.93164e-05 Reference value :  3.22164e-05 Reference value :  3.51164e-05 Reference value :  3.81164e-05 Reference value :  4.09164e-05 Reference value :  4.39164e-05 Reference value :  4.68164e-05 Reference value :  4.98164e-05 Reference value :  5.27164e-05 Reference value :  5.56164e-05 Reference value :  5.85164e-05 Reference value :  6.14164e-05 Reference value :  6.43164e-05 Reference value :  6.72164e-05 Reference value :  7.01164e-05 Reference value :  7.30164e-05 Reference value :  7.59164e-05 Reference value :  7.87164e-05 Reference value :  8.16164e-05 Reference value :  8.43164e-05 Reference value :  8.71164e-05 Reference value :  9.00164e-05 Reference value :  9.29164e-05 Reference value :  9.58164e-05 Reference value :  9.87164e-05 Reference value :  1.01616e-04 Reference value :  1.04516e-04 Reference value :  1.07416e-04 Reference value :  1.10216e-04 Reference value :  1.13116e-04 Reference value :  1.16016e-04 Reference value :  1.18916e-04 Reference value :  1.21816e-04 Reference value :  1.24716e-04 Reference value :  1.27616e-04 Reference value :  1.30516e-04 Reference value :  1.33416e-04 Reference value :  1.36316e-04 Reference value :  1.39216e-04 Reference value :  1.42116e-04 Reference value :  1.45016e-04 Reference value :  1.47916e-04 Reference value :  1.50716e-04 Reference value :  1.53516e-04 Reference value :  1.56416e-04 Reference value :  1.59316e-04 Reference value :  1.62216e-04 Reference value :  1.65016e-04 Reference value :  1.67916e-04 Reference value :  1.70716e-04 Reference value :  1.73616e-04 Reference value :  1.76516e-04 Reference value :  1.79416e-04 Reference value :  1.82316e-04 Reference value :  1.85216e-04 Reference value :  1.88016e-04 Reference value :  1.90916e-04 Reference value :  1.93816e-04 Reference value :  1.96616e-04 Reference value :  1.99516e-04 Reference value :  2.02316e-04 Reference value :  2.05216e-04 Reference value :  2.08116e-04 Reference value :  2.11016e-04 Reference value :  2.13916e-04 Reference value :  2.16816e-04 Reference value :  2.19716e-04 Reference value :  2.22516e-04 Reference value :  2.25316e-04 Reference value :  2.28216e-04 Reference value :  2.31016e-04 Reference value :  2.33816e-04 Reference value :  2.36716e-04 Reference value :  2.39616e-04 Reference value :  2.42316e-04 Reference value :  2.45216e-04 Reference value :  2.47916e-04 Reference value :  2.50616e-04 Reference value :  2.53416e-04 Reference value :  2.56216e-04 Reference value :  2.58816e-04 Reference value :  2.61216e-04 Reference value :  2.63216e-04 Reference value :  2.65916e-04 Reference value :  2.68716e-04 Reference value :  2.71516e-04 Reference value :  2.74416e-04 Reference value :  2.77316e-04 Reference value :  2.80216e-04 Reference value :  2.82916e-04 Reference value :  2.85616e-04 Reference value :  2.88416e-04 Reference value :  2.91216e-04 Reference value :  2.93916e-04 Reference value :  2.96816e-04 Reference value :  2.99116e-04 Reference value :  3.01916e-04 Reference value :  3.04816e-04 Reference value :  3.07716e-04 Reference value :  3.10516e-04 Reference value :  3.13316e-04 Reference value :  3.16216e-04 Reference value :  3.19016e-04 Reference value :  3.21816e-04 Reference value :  3.24616e-04 Reference value :  3.27416e-04 Reference value :  3.30316e-04 Reference value :  3.33216e-04 Reference value :  3.36016e-04 Reference value :  3.38816e-04 Reference value :  3.41716e-04 Reference value :  3.43916e-04 Reference value :  3.45816e-04 Reference value :  3.48516e-04 Reference value :  3.51216e-04 Reference value :  3.54016e-04 Reference value :  3.56816e-04 Reference value :  3.59616e-04 Reference value :  3.62416e-04 Reference value :  3.65216e-04 Reference value :  3.68016e-04 Reference value :  3.70916e-04 Reference value :  3.73616e-04 Reference value :  3.76516e-04 Reference value :  3.79316e-04 Reference value :  3.82116e-04 Reference value :  3.84816e-04 Reference value :  3.87516e-04 Reference value :  3.90316e-04 Reference value :  3.93116e-04 Reference value :  3.96016e-04 Reference value :  3.98816e-04 Reference value :  4.01516e-04 Reference value :  4.04316e-04 Reference value :  4.07016e-04 Reference value :  4.09716e-04 Reference value :  4.12516e-04 Reference value :  4.15316e-04 Reference value :  4.18116e-04 Reference value :  4.21016e-04 Reference value :  4.23816e-04 Reference value :  4.26616e-04 Reference value :  4.29416e-04 Reference value :  4.32216e-04 Reference value :  4.35116e-04 Reference value :  4.37916e-04 Reference value :  4.40616e-04 Reference value :  4.43416e-04 Reference value :  4.46316e-04 Reference value :  4.49116e-04 Reference value :  4.51916e-04 Reference value :  4.54716e-04 Reference value :  4.57616e-04 Reference value :  4.60516e-04 Reference value :  4.63316e-04 Reference value :  4.66216e-04 Reference value :  4.68916e-04 Reference value :  4.71716e-04 Reference value :  4.74516e-04 Reference value :  4.77416e-04 Reference value :  4.80216e-04 Reference value :  4.83116e-04 Reference value :  4.85716e-04 Reference value :  4.87916e-04 Reference value :  4.90016e-04 Reference value :  4.92516e-04 Reference value :  4.95216e-04 Reference value :  4.98016e-04 Reference value :  5.00916e-04 Reference value :  5.03816e-04 Reference value :  5.06616e-04 Reference value :  5.09416e-04 Reference value :  5.12316e-04 Reference value :  5.15116e-04 Reference value :  5.17916e-04 Reference value :  5.20716e-04 Reference value :  5.23516e-04 Reference value :  5.26416e-04 Reference value :  5.29316e-04 Reference value :  5.32116e-04 Reference value :  5.35116e-04 Reference value :  5.37916e-04 Reference value :  5.40716e-04 Reference value :  5.43316e-04 Reference value :  5.46116e-04 Reference value :  5.48916e-04 Reference value :  5.51816e-04 Reference value :  5.54616e-04 Reference value :  5.57616e-04 Reference value :  5.60516e-04 Reference value :  5.63416e-04 Reference value :  5.66316e-04 Reference value :  5.69116e-04 Reference value :  5.71916e-04 Reference value :  5.74716e-04 Reference value :  5.77416e-04 Reference value :  5.80316e-04 Reference value :  5.83016e-04 Reference value :  5.85816e-04 Reference value :  5.88716e-04 Reference value :  5.91516e-04 Reference value :  5.94316e-04 Reference value :  5.97116e-04 Reference value :  5.99916e-04 Reference value :  6.02716e-04 Reference value :  6.05516e-04 Reference value :  6.08316e-04 Reference value :  6.11216e-04 Reference value :  6.14016e-04 Reference value :  6.16816e-04 Reference value :  6.19616e-04 Reference value :  6.22416e-04 Reference value :  6.25216e-04 Reference value :  6.28116e-04 Reference value :  6.30916e-04 Reference value :  6.33716e-04 Reference value :  6.36516e-04 Reference value :  6.39316e-04 Reference value :  6.42016e-04 Reference value :  6.44916e-04 Reference value :  6.47816e-04 Reference value :  6.50716e-04 Reference value :  6.53516e-04 Reference value :  6.56416e-04 Reference value :  6.59316e-04 Reference value :  6.62216e-04 Reference value :  6.65016e-04 Reference value :  6.67716e-04 Reference value :  6.70716e-04 Reference value :  6.73516e-04 Reference value :  6.76416e-04 Reference value :  6.79216e-04 Reference value :  6.81916e-04 Reference value :  6.84716e-04 Reference value :  6.87616e-04 Reference value :  6.90516e-04 Reference value :  6.93316e-04 Reference value :  6.96216e-04 Reference value :  6.99016e-04 Reference value :  7.01816e-04 Reference value :  7.04516e-04 Reference value :  7.07416e-04 Reference value :  7.09816e-04 Reference value :  7.12116e-04 Reference value :  7.14416e-04 Reference value :  7.16616e-04 Reference value :  7.19016e-04 Reference value :  7.20816e-04 Reference value :  7.22716e-04 Reference value :  7.25116e-04 Reference value :  7.27616e-04 Reference value :  7.30016e-04 Reference value :  7.31716e-04 Reference value :  7.33916e-04 Reference value :  7.36316e-04 Reference value :  7.38416e-04 Reference value :  7.40316e-04 Reference value :  7.42316e-04 Reference value :  7.44416e-04 Reference value :  7.46316e-04 Reference value :  7.48316e-04 Reference value :  7.50216e-04 Reference value :  7.52216e-04 Reference value :  7.54316e-04 Reference value :  7.56416e-04 Reference value :  7.58516e-04 Reference value :  7.60416e-04 Reference value :  7.63116e-04 Reference value :  7.66016e-04 Reference value :  7.68816e-04 Reference value :  7.71516e-04 Reference value :  7.74416e-04 Reference value :  7.77216e-04 Reference value :  7.80216e-04 Reference value :  7.83116e-04
+No. of Data Rows : 7903
+T0 2.000000e-06
+
+Error: measure  ed1  when(WHEN) : out of interval
+Warning from checkvalid: vector ed1 is not available or has zero length.
+ meas tran ed1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=1 failed!
+
+
+Error: measure  el1  when(WHEN) : out of interval
+Warning from checkvalid: vector el1 is not available or has zero length.
+ meas tran el1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=1 failed!
+
+
+Error: measure  eh1  when(WHEN) : out of interval
+Warning from checkvalid: vector eh1 is not available or has zero length.
+ meas tran eh1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=1 failed!
+
+
+Error: measure  ed2  when(WHEN) : out of interval
+Warning from checkvalid: vector ed2 is not available or has zero length.
+ meas tran ed2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=2 failed!
+
+
+Error: measure  el2  when(WHEN) : out of interval
+Warning from checkvalid: vector el2 is not available or has zero length.
+ meas tran el2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=2 failed!
+
+
+Error: measure  eh2  when(WHEN) : out of interval
+Warning from checkvalid: vector eh2 is not available or has zero length.
+ meas tran eh2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=2 failed!
+
+
+Error: measure  ed3  when(WHEN) : out of interval
+Warning from checkvalid: vector ed3 is not available or has zero length.
+ meas tran ed3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=3 failed!
+
+
+Error: measure  el3  when(WHEN) : out of interval
+Warning from checkvalid: vector el3 is not available or has zero length.
+ meas tran el3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=3 failed!
+
+
+Error: measure  eh3  when(WHEN) : out of interval
+Warning from checkvalid: vector eh3 is not available or has zero length.
+ meas tran eh3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=3 failed!
+
+
+Error: measure  ed4  when(WHEN) : out of interval
+Warning from checkvalid: vector ed4 is not available or has zero length.
+ meas tran ed4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=4 failed!
+
+
+Error: measure  el4  when(WHEN) : out of interval
+Warning from checkvalid: vector el4 is not available or has zero length.
+ meas tran el4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=4 failed!
+
+
+Error: measure  eh4  when(WHEN) : out of interval
+Warning from checkvalid: vector eh4 is not available or has zero length.
+ meas tran eh4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=4 failed!
+
+
+Error: measure  ed5  when(WHEN) : out of interval
+Warning from checkvalid: vector ed5 is not available or has zero length.
+ meas tran ed5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=5 failed!
+
+
+Error: measure  el5  when(WHEN) : out of interval
+Warning from checkvalid: vector el5 is not available or has zero length.
+ meas tran el5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=5 failed!
+
+
+Error: measure  eh5  when(WHEN) : out of interval
+Warning from checkvalid: vector eh5 is not available or has zero length.
+ meas tran eh5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=5 failed!
+
+
+Error: measure  ed6  when(WHEN) : out of interval
+Warning from checkvalid: vector ed6 is not available or has zero length.
+ meas tran ed6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=6 failed!
+
+
+Error: measure  el6  when(WHEN) : out of interval
+Warning from checkvalid: vector el6 is not available or has zero length.
+ meas tran el6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=6 failed!
+
+
+Error: measure  eh6  when(WHEN) : out of interval
+Warning from checkvalid: vector eh6 is not available or has zero length.
+ meas tran eh6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=6 failed!
+
+
+Error: measure  ed7  when(WHEN) : out of interval
+Warning from checkvalid: vector ed7 is not available or has zero length.
+ meas tran ed7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=7 failed!
+
+
+Error: measure  el7  when(WHEN) : out of interval
+Warning from checkvalid: vector el7 is not available or has zero length.
+ meas tran el7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=7 failed!
+
+
+Error: measure  eh7  when(WHEN) : out of interval
+Warning from checkvalid: vector eh7 is not available or has zero length.
+ meas tran eh7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=7 failed!
+
+
+Error: measure  ed8  when(WHEN) : out of interval
+Warning from checkvalid: vector ed8 is not available or has zero length.
+ meas tran ed8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=8 failed!
+
+
+Error: measure  el8  when(WHEN) : out of interval
+Warning from checkvalid: vector el8 is not available or has zero length.
+ meas tran el8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=8 failed!
+
+
+Error: measure  eh8  when(WHEN) : out of interval
+Warning from checkvalid: vector eh8 is not available or has zero length.
+ meas tran eh8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=8 failed!
+
+
+Error: measure  ed9  when(WHEN) : out of interval
+Warning from checkvalid: vector ed9 is not available or has zero length.
+ meas tran ed9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=9 failed!
+
+
+Error: measure  el9  when(WHEN) : out of interval
+Warning from checkvalid: vector el9 is not available or has zero length.
+ meas tran el9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=9 failed!
+
+
+Error: measure  eh9  when(WHEN) : out of interval
+Warning from checkvalid: vector eh9 is not available or has zero length.
+ meas tran eh9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=9 failed!
+
+
+Error: measure  ed10  when(WHEN) : out of interval
+Warning from checkvalid: vector ed10 is not available or has zero length.
+ meas tran ed10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=10 failed!
+
+
+Error: measure  el10  when(WHEN) : out of interval
+Warning from checkvalid: vector el10 is not available or has zero length.
+ meas tran el10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=10 failed!
+
+
+Error: measure  eh10  when(WHEN) : out of interval
+Warning from checkvalid: vector eh10 is not available or has zero length.
+ meas tran eh10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=10 failed!
+
+
+Error: measure  ed11  when(WHEN) : out of interval
+Warning from checkvalid: vector ed11 is not available or has zero length.
+ meas tran ed11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=11 failed!
+
+
+Error: measure  el11  when(WHEN) : out of interval
+Warning from checkvalid: vector el11 is not available or has zero length.
+ meas tran el11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=11 failed!
+
+
+Error: measure  eh11  when(WHEN) : out of interval
+Warning from checkvalid: vector eh11 is not available or has zero length.
+ meas tran eh11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=11 failed!
+
+
+Error: measure  ed12  when(WHEN) : out of interval
+Warning from checkvalid: vector ed12 is not available or has zero length.
+ meas tran ed12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=12 failed!
+
+
+Error: measure  el12  when(WHEN) : out of interval
+Warning from checkvalid: vector el12 is not available or has zero length.
+ meas tran el12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=12 failed!
+
+
+Error: measure  eh12  when(WHEN) : out of interval
+Warning from checkvalid: vector eh12 is not available or has zero length.
+ meas tran eh12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=12 failed!
+
+
+Error: measure  ed13  when(WHEN) : out of interval
+Warning from checkvalid: vector ed13 is not available or has zero length.
+ meas tran ed13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=13 failed!
+
+
+Error: measure  el13  when(WHEN) : out of interval
+Warning from checkvalid: vector el13 is not available or has zero length.
+ meas tran el13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=13 failed!
+
+
+Error: measure  eh13  when(WHEN) : out of interval
+Warning from checkvalid: vector eh13 is not available or has zero length.
+ meas tran eh13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=13 failed!
+
+
+Error: measure  ed14  when(WHEN) : out of interval
+Warning from checkvalid: vector ed14 is not available or has zero length.
+ meas tran ed14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=14 failed!
+
+
+Error: measure  el14  when(WHEN) : out of interval
+Warning from checkvalid: vector el14 is not available or has zero length.
+ meas tran el14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=14 failed!
+
+
+Error: measure  eh14  when(WHEN) : out of interval
+Warning from checkvalid: vector eh14 is not available or has zero length.
+ meas tran eh14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=14 failed!
+
+
+Error: measure  ed15  when(WHEN) : out of interval
+Warning from checkvalid: vector ed15 is not available or has zero length.
+ meas tran ed15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=15 failed!
+
+
+Error: measure  el15  when(WHEN) : out of interval
+Warning from checkvalid: vector el15 is not available or has zero length.
+ meas tran el15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=15 failed!
+
+
+Error: measure  eh15  when(WHEN) : out of interval
+Warning from checkvalid: vector eh15 is not available or has zero length.
+ meas tran eh15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=15 failed!
+
+
+Error: measure  ed16  when(WHEN) : out of interval
+Warning from checkvalid: vector ed16 is not available or has zero length.
+ meas tran ed16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=16 failed!
+
+
+Error: measure  el16  when(WHEN) : out of interval
+Warning from checkvalid: vector el16 is not available or has zero length.
+ meas tran el16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=16 failed!
+
+
+Error: measure  eh16  when(WHEN) : out of interval
+Warning from checkvalid: vector eh16 is not available or has zero length.
+ meas tran eh16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=16 failed!
+
+
+Error: measure  ed17  when(WHEN) : out of interval
+Warning from checkvalid: vector ed17 is not available or has zero length.
+ meas tran ed17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=17 failed!
+
+
+Error: measure  el17  when(WHEN) : out of interval
+Warning from checkvalid: vector el17 is not available or has zero length.
+ meas tran el17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=17 failed!
+
+
+Error: measure  eh17  when(WHEN) : out of interval
+Warning from checkvalid: vector eh17 is not available or has zero length.
+ meas tran eh17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=17 failed!
+
+
+Error: measure  ed18  when(WHEN) : out of interval
+Warning from checkvalid: vector ed18 is not available or has zero length.
+ meas tran ed18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=18 failed!
+
+
+Error: measure  el18  when(WHEN) : out of interval
+Warning from checkvalid: vector el18 is not available or has zero length.
+ meas tran el18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=18 failed!
+
+
+Error: measure  eh18  when(WHEN) : out of interval
+Warning from checkvalid: vector eh18 is not available or has zero length.
+ meas tran eh18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=18 failed!
+
+
+Error: measure  txa  when(WHEN) : out of interval
+Warning from checkvalid: vector txa is not available or has zero length.
+ meas tran txa when v(xa)=0.9 rise=1 failed!
+
+
+Error: measure  txb  when(WHEN) : out of interval
+Warning from checkvalid: vector txb is not available or has zero length.
+ meas tran txb when v(xb)=0.9 rise=1 failed!
+
+qidle               =  2.589012e-07 at=  1.600000e-10
+qidle = 2.589012000000e-07
+xidle               =  1.799999e+00 at=  2.048000e-08
+xidle = 1.799999000000e+00
+xmin                =  1.655358e+00 at=  7.848400e-04
+xmin = 1.655358000000e+00
+visla               =  1.932560e+00
+vislamax            =  2.143533e+00 at=  2.216429e-06
+xfin                =  1.656263e+00
+ngspice-44.2 done
+salida 0

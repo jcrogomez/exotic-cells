@@ -10,6 +10,7 @@ Reader 2 (the two-range relaxation oscillator of [MISFIT-17](../../experiments/m
 | `reader2_loop.v` | The loop as library cells, version 2 (with hysteresis, MISFIT-28); version 1 was the netlist of MISFIT-24. The front end `reader2fe` is placed outside, on `x`, `prenh`, `prenl` |
 | `config.json` | LibreLane configuration of the block (MISFIT-25) |
 | `unit/` | The unit: floorplan and pin template of the re-placed block (`plano.py`, `config.json`), assembly with `reader2fe` (`gen_assemble.py`) and its DRC + LVS (`lvs.sh`, `top_ref.v`) (MISFIT-27) |
+| `macro/` | The unit joined to XC-20's 7-seat matrix as `reader2_macro` (`gen_macro.py`), its DRC + LVS and mutants (`lvs.sh`, `top_ref.v`) and the ground-continuity check on a tap-less copy (`lvs_masa.sh`) (MISFIT-29) |
 | `reader2_loop_model.v` | Behavioural stand-in for the loop, for tests only |
 | `tb_reader2_slot.v`, `run.sh` | Functional test and its mutant (`test.txt`, `mutant.txt`) |
 
@@ -48,8 +49,13 @@ The difference removes the first interval, which is several periods long because
   corners and both ranges, out-of-sample currents within −1.3..+1.2 %, counter taps on their edges, ten mismatch chips
   sound, still oscillating cleanly at 31.6 pA. The first pass failed on a simulator artefact (1 µs maximum step); low-range
   decks of this loop need a maximum step of 0.1 µs or less.
+- **Joined to seats** ([MISFIT-29](../../experiments/misfit29/RESULTADOS.md)): `reader2_macro`, the unit on top of XC-20's
+  7-seat matrix, 46.92 × 64.24 µm, node `x` internal, pins `en`, `pre`, `src[1:0]`, `xa`, `xb`, `SEL0..6`. Rule-clean, LVS
+  match. Extracted whole it reads as the unit did (out-of-sample within −1.33..+1.19 %), the farthest seat like the
+  nearest, and current into an unselected seat gives no edge. Magic's LVS does not see a cut ground strap (grounds merge
+  through the substrate): ground continuity is checked with `macro/lvs_masa.sh`.
 - **Not done:** noise; start-up without initial conditions; supply other than 1.8 V on the extracted unit; `xb` at 4096
-  and `src` = 3; KLayout rule check on the unit. Whether the tap values give enough counts over the whole current range at
+  and `src` = 3; KLayout rule check on the unit and the macro; 64 seats in layout; wire resistance. Whether the tap values give enough counts over the whole current range at
   the chip's clock is not computed here.
 - The seats hang from `x`; their select lines come from the core as in MISFIT-13.
 

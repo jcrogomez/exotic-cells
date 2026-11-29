@@ -111,6 +111,10 @@ This page is the single to-do list. What goes on the first tile and its tests, i
   First pass had two false predictions from one stalled deck, traced to the 1 µs simulation step; rerun at 0.1 µs under a
   sealed amendment, twelve of twelve held. MISFIT-26's stop and miscount were the same artefact; its partial pulses were
   not ([report](../experiments/misfit28/RESULTADOS.md)).
+- 2026-11-29 · MISFIT-29: reader 2 joined to XC-20's 7-seat matrix as one macro (46.92 × 64.24 µm), extracted whole:
+  reads as in MISFIT-28 (24 of 24 within 1.4 %), seat position and an unselected seat do not matter; adopted. One
+  prediction false: LVS misses a cut ground, now covered by a tap-less LVS copy with two mutants
+  ([report](../experiments/misfit29/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).
