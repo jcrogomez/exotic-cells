@@ -1,0 +1,2 @@
+7fdbedd9c8c630897e31117ca039b71fa2554036726426c0ba320db66268cbb1  cells/preregistros/MISFIT-30_2026-11-29_calibrador_conmutado.md
+# sellado 2026-11-29 12:44:18 EST, antes de correr ningun deck de la lista
