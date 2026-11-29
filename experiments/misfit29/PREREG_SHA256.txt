@@ -1,0 +1,2 @@
+4fc7a0195649cf2368e906be5718e25e6e886a0ae68a5dd361406e2f84d1b6ad  cells/preregistros/MISFIT-29_2026-11-29_lector2_con_matriz.md
+# sellado 2026-11-29 08:10:24 EST, antes de ejecutar el ensamblado
