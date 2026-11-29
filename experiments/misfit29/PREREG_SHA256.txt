@@ -1,2 +1,5 @@
 4fc7a0195649cf2368e906be5718e25e6e886a0ae68a5dd361406e2f84d1b6ad  cells/preregistros/MISFIT-29_2026-11-29_lector2_con_matriz.md
 # sellado 2026-11-29 08:10:24 EST, antes de ejecutar el ensamblado
+# --- enmienda 1 ---
+3b2f47b96fa16ae7c3027527a7295f154fd5c0c183bf7b24cd4985a8f2cf1044  cells/preregistros/MISFIT-29_2026-11-29_lector2_con_matriz.md
+# enmienda 1 sellada 2026-11-29 08:13:37 EST, antes de ejecutar lvs_masa.sh

@@ -99,3 +99,35 @@ distinta de 1,8 V; arranque sin `.ic`; KLayout sobre el macro.
 Los guiones del físico se sellan ahora. `gen29.py` y `analiza29.py` necesitan los nombres de la extracción plana, que
 no existe hasta correr el físico: se escriben después y se sellan y suben antes de lanzar ningún deck. Las
 predicciones de arriba no se tocan entre un paso y otro.
+
+## Enmienda 1 (2026-11-29, después del físico; el texto de arriba no se toca)
+
+**Qué salió** (`8ee3b40`, subido tal cual): D1 cumplida; `noX` detectado; `selcruz` detectado ("Top level cell failed
+pin matching"), así que D3 cumplida; **`noGND` no detectado: D2 falsa.**
+
+**Por qué, y por qué debí saberlo.** Magic une en una sola red todo lo que toca el sustrato. El riel GND de la matriz
+lleva tomas de sustrato y la unidad también: con la vía cortada siguen siendo la misma red para el LVS. Es el punto
+ciego S2 de MISFIT-04, escrito en este repo, y no lo usé al predecir. Consecuencia que no había visto: **la masa de la
+parte analógica en la unidad (MISFIT-27 y 28) tampoco ha tenido nunca un mutante**; sus tres mutantes eran `noX`,
+`noPRENL` y `noVDD`.
+
+**Instrumento nuevo** (`instrument/reader2/macro/lvs_masa.sh`): LVS sobre una copia del macro a la que se le borran los
+contactos de sustrato de las dos celdas propias (`xc20w`, `reader2fe`). En la copia, su GND solo llega a VGND por
+metal. La copia no pasaría DRC; solo sirve para esta comprobación. Los transistores siguen teniendo su cuerpo en el
+sustrato, que la unidad ata a VGND con las tomas de las celdas de librería.
+
+| # | Predicción |
+|---|---|
+| M1 | Copia sin tomas, sin cortes: LVS coincide (control: el instrumento no rompe lo que está bien) |
+| M2 | Copia sin tomas, vía 3 de la masa de la matriz borrada: LVS distinto |
+| M3 | Copia sin tomas, vía 3 de la masa de la parte analógica borrada: LVS distinto |
+
+Testigo de que el punto ciego existe: el `noGND` de arriba (con tomas, coincide).
+
+**Reglas.** D2 queda falsa. El macro se adopta si se cumplen D1, D4, D5, D6 **y M1, M2, M3**. Si M1 falla, el
+instrumento no sirve y se busca otro (sin segunda variante a ciegas: se escribe qué no empareja). Si M2 o M3 fallan
+con M1 cumplida, hay una masa que no está unida por metal o un segundo camino que no conozco: se localiza antes de
+simular nada. Lo eléctrico no se lanza hasta tener M1 a M3.
+
+Nota menor: la línea de resumen de `lvs.sh` imprime "pins:" vacío por un error mío en esa línea (el recuento no
+funciona); el veredicto sale de "Final result", que sí está.

@@ -3,3 +3,6 @@ e6d705fbcf6e66ee20876b2fe3a70d2ebe420a2345a64028249113d19097e880  corre_fisico.s
 9d438fecec371027227654b3db8289c5144cd9accef53e350d6a66aa6dc36149  ../../instrument/reader2/macro/lvs.sh
 7846e4885bf491dc915e381c89396592ecd31c7d90e3c449b7814cd609703bea  ../../instrument/reader2/macro/top_ref.v
 # paso 1 (fisico) sellado 2026-11-29 08:10:24 EST, antes de ejecutarlo
+# --- enmienda 1 ---
+b30ff73ee43d318552d68bab5e79edd3047e1b210d85ab0e5583d79edd570230  ../../instrument/reader2/macro/lvs_masa.sh
+# sellado 2026-11-29 08:13:37 EST, antes de ejecutarlo
