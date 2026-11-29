@@ -107,6 +107,10 @@ This page is the single to-do list. What goes on the first tile and its tests, i
   the node held, eight of eight predictions held; cells not placed yet ([report](../experiments/misfit24/RESULTADOS.md)).
 - 2026-11-27 · Night plan on reader 2, 178 runs: counter, node wire, 63 seats and mismatch hold; supply moves a reading
   5–10 % per 100 mV unless recalibrated; three of sixteen predictions false ([report](../experiments/noche_1126/RESULTADOS.md)).
+- 2026-11-28 · MISFIT-28: reader 2's loop with hysteresis from library cells, extracted unit: adopted on a second pass.
+  First pass had two false predictions from one stalled deck, traced to the 1 µs simulation step; rerun at 0.1 µs under a
+  sealed amendment, twelve of twelve held. MISFIT-26's stop and miscount were the same artefact; its partial pulses were
+  not ([report](../experiments/misfit28/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).

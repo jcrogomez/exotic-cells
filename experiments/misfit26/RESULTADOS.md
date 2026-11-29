@@ -88,3 +88,12 @@ cada flanco medido a tres alturas para ver pulsos a medias, y más puntos entre 
 - Que haya más pulsos a medias que no llegaron a mover el contador: solo medí los que cruzan 0,9 V y el efecto en `xb`.
 - Que el reparto 15 %/25 % cambie con otro extractor.
 - Que a 10 µA el nodo caído en reposo (B5) altere el primer intervalo; la lectura por diferencia lo quita, sin comprobar.
+
+## Corrección posterior (2026-11-28, MISFIT-28)
+
+Los dos fallos serios de arriba dependían del paso de simulación. Repetidos con paso máximo de 0,1 µs en vez de 1 µs
+([`../misfit28/diag/testigos_paso.txt`](../misfit28/diag/testigos_paso.txt), exploratorio): a ff −40 y 100 pA el
+oscilador **no se para** (18 flancos), y a ff 85 y 316 pA `xb` **sube en su flanco**. El q = qb = 0,725 V era el
+equilibrio inestable del cerrojo, al que el simulador llegó de un paso de 1 µs. Lo que sí queda con paso fino son pulsos
+a medias: q cruza 0,3 V más veces que 0,9 V. La lectura "el lazo no tiene histéresis" se sostiene; "el oscilador se para"
+y "una cuenta de más", no. Los veredictos B1 y B4 quedan como salieron.

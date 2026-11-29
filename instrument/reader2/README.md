@@ -7,7 +7,7 @@ Reader 2 (the two-range relaxation oscillator of [MISFIT-17](../../experiments/m
 | File | What it is |
 |---|---|
 | `reader2_slot.v` | The wrapper: run logic, a 13-bit ripple counter on the loop output, two sticky outputs |
-| `reader2_loop.v` | The loop as library cells, the netlist simulated in MISFIT-24. The front end `reader2fe` is placed outside, on `x`, `prenh`, `prenl` |
+| `reader2_loop.v` | The loop as library cells, version 2 (with hysteresis, MISFIT-28); version 1 was the netlist of MISFIT-24. The front end `reader2fe` is placed outside, on `x`, `prenh`, `prenl` |
 | `config.json` | LibreLane configuration of the block (MISFIT-25) |
 | `unit/` | The unit: floorplan and pin template of the re-placed block (`plano.py`, `config.json`), assembly with `reader2fe` (`gen_assemble.py`) and its DRC + LVS (`lvs.sh`, `top_ref.v`) (MISFIT-27) |
 | `reader2_loop_model.v` | Behavioural stand-in for the loop, for tests only |
@@ -39,12 +39,18 @@ The difference removes the first interval, which is several periods long because
   flow buffers `x` and the loop and still reports a clean block.
 - **Assembled** ([MISFIT-27](../../experiments/misfit27/RESULTADOS.md)): the block re-placed at 46.9 × 46.2 µm with pins by template, joined to
   `reader2fe` as `reader2_unit` (46.9 × 56.2 µm): 0 rule violations in Magic, LVS match, three LVS mutants caught.
-- **Open defect** ([MISFIT-26](../../experiments/misfit26/RESULTADOS.md)): extracted with parasitics, the loop shows no hysteresis. At
-  100–316 pA in fast corners the latch dwells at intermediate voltages; the counter got one extra count in one deck and the
-  oscillator stopped in another. The loop in `reader2_loop.v` is the one with the defect; the fix is MISFIT-28.
-- **Not done:** simulation of the assembled unit. The
-  structural loop has only been simulated as a SPICE netlist (MISFIT-24), not through this Verilog. Whether the tap
-  values give enough counts over the whole current range at the chip's clock is not computed here.
+- **Hysteresis** ([MISFIT-28](../../experiments/misfit28/RESULTADOS.md)): `reader2_loop.v` is version 2. The second comparator
+  stage is an `inv_4` and an `inv_1` feeds the third stage back onto it, so one net (`c2`) has two drivers on purpose;
+  the block's configuration turns the synthesis check for that into a warning, and the check that `c2` is the only such
+  net is part of the test. Without it the extracted loop gave partial pulses on slow ramps
+  ([MISFIT-26](../../experiments/misfit26/RESULTADOS.md), as corrected there).
+- **Simulated as a unit** (MISFIT-28, extracted with parasitics, second pass): 18 clean edges in 64 of 64 decks over four
+  corners and both ranges, out-of-sample currents within −1.3..+1.2 %, counter taps on their edges, ten mismatch chips
+  sound, still oscillating cleanly at 31.6 pA. The first pass failed on a simulator artefact (1 µs maximum step); low-range
+  decks of this loop need a maximum step of 0.1 µs or less.
+- **Not done:** noise; start-up without initial conditions; supply other than 1.8 V on the extracted unit; `xb` at 4096
+  and `src` = 3; KLayout rule check on the unit. Whether the tap values give enough counts over the whole current range at
+  the chip's clock is not computed here.
 - The seats hang from `x`; their select lines come from the core as in MISFIT-13.
 
 ## Rules of use (simulation, [night of 2026-11-26](../../experiments/noche_1126/RESULTADOS.md))
