@@ -1,0 +1,134 @@
+# enmienda 1: rango bajo de e1/ (paso <= 0,1 us); rango alto, zero, largo, testigos y fisico de la primera pasada
+
+## rango bajo · tt 27
+  Q = 83.61 fC (-0.9 % frente al bloque de MISFIT-26), IL = -0.192 pA, td = 0.67 ns; nodo minimo 0.755 V
+  extra (no cuenta en C3) 3.162e-11 A: error -0.50 %, dispersion 0.18 %, intervalos 0.997..1.002
+  extra (no cuenta en C3) 5.623e-11 A: error -0.26 %, dispersion 0.19 %, intervalos 0.997..1.002
+  extra (no cuenta en C3) 1.778e-10 A: error +0.07 %, dispersion 0.18 %, intervalos 0.997..1.003
+  fuera de muestra 3.162e-10 A: error +0.02 %, dispersion 0.12 %, intervalos 0.998..1.002
+  extra (no cuenta en C3) 5.623e-10 A: error +0.07 %, dispersion 0.17 %, intervalos 0.998..1.003
+  fuera de muestra 3.162e-09 A: error -0.04 %, dispersion 0.18 %, intervalos 0.998..1.003
+  fuera de muestra 1.000e-07 A: error -0.12 %, dispersion 0.40 %, intervalos 0.990..1.003
+
+## rango bajo · ff -40
+  Q = 89.12 fC (-1.1 % frente al bloque de MISFIT-26), IL = -0.058 pA, td = 0.06 ns; nodo minimo 0.708 V
+  extra (no cuenta en C3) 3.162e-11 A: error -0.06 %, dispersion 0.22 %, intervalos 0.996..1.004
+  extra (no cuenta en C3) 5.623e-11 A: error -0.06 %, dispersion 0.24 %, intervalos 0.996..1.003
+  extra (no cuenta en C3) 1.778e-10 A: error +0.01 %, dispersion 0.23 %, intervalos 0.997..1.004
+  fuera de muestra 3.162e-10 A: error +0.05 %, dispersion 0.20 %, intervalos 0.997..1.003
+  extra (no cuenta en C3) 5.623e-10 A: error -0.10 %, dispersion 0.18 %, intervalos 0.997..1.003
+  fuera de muestra 3.162e-09 A: error -0.11 %, dispersion 0.22 %, intervalos 0.997..1.004
+  fuera de muestra 1.000e-07 A: error +0.08 %, dispersion 0.19 %, intervalos 0.997..1.004
+
+## rango bajo · ss 85
+  Q = 95.88 fC (-0.3 % frente al bloque de MISFIT-26), IL = -6.093 pA, td = 1.42 ns; nodo minimo 0.796 V
+  extra (no cuenta en C3) 3.162e-11 A: error +11.02 %, dispersion 0.09 %, intervalos 0.998..1.001
+  extra (no cuenta en C3) 5.623e-11 A: error +6.30 %, dispersion 0.13 %, intervalos 0.998..1.002
+  extra (no cuenta en C3) 1.778e-10 A: error +2.04 %, dispersion 0.09 %, intervalos 0.999..1.001
+  fuera de muestra 3.162e-10 A: error +1.23 %, dispersion 0.11 %, intervalos 0.998..1.002
+  extra (no cuenta en C3) 5.623e-10 A: error +0.79 %, dispersion 0.11 %, intervalos 0.997..1.002
+  fuera de muestra 3.162e-09 A: error +0.17 %, dispersion 0.13 %, intervalos 0.997..1.002
+  fuera de muestra 1.000e-07 A: error -0.09 %, dispersion 0.09 %, intervalos 0.998..1.001
+
+## rango bajo · ff 85
+  Q = 81.46 fC (-0.6 % frente al bloque de MISFIT-26), IL = +2.432 pA, td = 0.50 ns; nodo minimo 0.750 V
+  extra (no cuenta en C3) 3.162e-11 A: error -0.67 %, dispersion 0.27 %, intervalos 0.995..1.004
+  extra (no cuenta en C3) 5.623e-11 A: error -0.18 %, dispersion 0.15 %, intervalos 0.998..1.003
+  extra (no cuenta en C3) 1.778e-10 A: error +0.04 %, dispersion 0.26 %, intervalos 0.995..1.004
+  fuera de muestra 3.162e-10 A: error +0.12 %, dispersion 0.16 %, intervalos 0.998..1.003
+  extra (no cuenta en C3) 5.623e-10 A: error +0.10 %, dispersion 0.33 %, intervalos 0.996..1.005
+  fuera de muestra 3.162e-09 A: error +0.02 %, dispersion 0.21 %, intervalos 0.996..1.002
+  fuera de muestra 1.000e-07 A: error -0.17 %, dispersion 0.24 %, intervalos 0.996..1.004
+
+## rango alto · tt 27
+  Q = 189.72 fC (+1.0 % frente al bloque de MISFIT-26), IL = -19.206 pA, td = 5.90 ns; nodo minimo 0.678 V
+  fuera de muestra 3.162e-08 A: error -0.18 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.56 %, dispersion 0.02 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -0.91 %, dispersion 0.02 %, intervalos 1.000..1.000
+
+## rango alto · ff -40
+  Q = 202.59 fC (+0.9 % frente al bloque de MISFIT-26), IL = -8.268 pA, td = 4.66 ns; nodo minimo 0.662 V
+  fuera de muestra 3.162e-08 A: error -0.22 %, dispersion 0.00 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.39 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -0.52 %, dispersion 0.03 %, intervalos 0.999..1.000
+
+## rango alto · ss 85
+  Q = 177.94 fC (+1.1 % frente al bloque de MISFIT-26), IL = -53.308 pA, td = 8.88 ns; nodo minimo 0.669 V
+  fuera de muestra 3.162e-08 A: error -0.05 %, dispersion 0.02 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.83 %, dispersion 0.02 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -1.29 %, dispersion 0.21 %, intervalos 0.995..1.002
+
+## rango alto · ff 85
+  Q = 195.46 fC (+1.0 % frente al bloque de MISFIT-26), IL = -10.244 pA, td = 4.20 ns; nodo minimo 0.717 V
+  fuera de muestra 3.162e-08 A: error -0.24 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.37 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -0.50 %, dispersion 0.05 %, intervalos 0.999..1.000
+
+## desajuste: ff_mm, 5 semillas, 100 y 316 pA
+  ff 85 1.000e-10 A semilla 1: flancos 18/18/18, a medias False, intervalos 0.9956068804901985..1.0017947786820343, xa 1.99999999981465e-09, xb 0.0, T 0.0009368286
+  ff 85 3.162e-10 A semilla 1: flancos 18/18/18, a medias False, intervalos 0.9977656654855052..1.0022480409518713, xa 2.0000000000314905e-09, xb 1.99999999981465e-09, T 0.00026994615
+  ff 85 1.000e-10 A semilla 2: flancos 18/18/18, a medias False, intervalos 0.9981416454838701..1.0026559123313694, xa 1.0000000003410059e-09, xb 0.0, T 0.0007141802
+  ff 85 3.162e-10 A semilla 2: flancos 18/18/18, a medias False, intervalos 0.9961066467656952..1.0031881377772922, xa 2.0000000000314905e-09, xb 1.99999999981465e-09, T 0.00024542853999999997
+  ff 85 1.000e-10 A semilla 3: flancos 18/18/18, a medias False, intervalos 0.9972581723193062..1.0030457272936, xa 9.999999994736442e-10, xb 0.0, T 0.0008022385999999999
+  ff 85 3.162e-10 A semilla 3: flancos 18/18/18, a medias False, intervalos 0.9970742153352512..1.003448372375304, xa 9.99999999907325e-10, xb 1.99999999981465e-09, T 0.00025760269
+  ff 85 1.000e-10 A semilla 4: flancos 18/18/18, a medias False, intervalos 0.997593946976346..1.0045664108965486, xa 1.99999999981465e-09, xb 0.0, T 0.0007957015
+  ff 85 3.162e-10 A semilla 4: flancos 18/18/18, a medias False, intervalos 0.9964439371357732..1.0047133935387518, xa 2.0000000000314905e-09, xb 2.0000000006820118e-09, T 0.00025430934
+  ff 85 1.000e-10 A semilla 5: flancos 18/18/18, a medias False, intervalos 0.995855800251547..1.0026097933530205, xa 1.99999999981465e-09, xb 0.0, T 0.0009520294
+  ff 85 3.162e-10 A semilla 5: flancos 18/18/18, a medias False, intervalos 0.9976471289700668..1.0014997355828898, xa 9.99999999907325e-10, xb 1.99999999981465e-09, T 0.00026968753999999996
+  ff -40 1.000e-10 A semilla 1: flancos 18/18/18, a medias False, intervalos 0.9966663444029437..1.0047410463163933, xa 1.99999999981465e-09, xb 0.0, T 0.0009019528000000001
+  ff -40 3.162e-10 A semilla 1: flancos 18/18/18, a medias False, intervalos 0.9971778761612456..1.0052228128540253, xa 1.99999999981465e-09, xb 2.0000000006820118e-09, T 0.00028533475000000003
+  ff -40 1.000e-10 A semilla 2: flancos 18/18/18, a medias False, intervalos 0.9952236887058779..1.006663235214788, xa 9.999999994736442e-10, xb 0.0, T 0.0008898080000000001
+  ff -40 3.162e-10 A semilla 2: flancos 18/18/18, a medias False, intervalos 0.9960739383931048..1.0067969801668835, xa 2.0000000000314905e-09, xb 1.99999999981465e-09, T 0.00028144999
+  ff -40 1.000e-10 A semilla 3: flancos 18/18/18, a medias False, intervalos 0.997676858270728..1.0032808254734065, xa 2.0000000006820118e-09, xb 0.0, T 0.0008963293
+  ff -40 3.162e-10 A semilla 3: flancos 18/18/18, a medias False, intervalos 0.9976130376431579..1.0028216218833552, xa 9.99999999907325e-10, xb 1.99999999981465e-09, T 0.00028376233
+  ff -40 1.000e-10 A semilla 4: flancos 18/18/18, a medias False, intervalos 0.9952853570346086..1.0036031950860207, xa 9.999999994736442e-10, xb 0.0, T 0.0008878509000000001
+  ff -40 3.162e-10 A semilla 4: flancos 18/18/18, a medias False, intervalos 0.9975899213545039..1.002920780355635, xa 1.0000000001241655e-09, xb 2.0000000006820118e-09, T 0.00028055516
+  ff -40 1.000e-10 A semilla 5: flancos 18/18/18, a medias False, intervalos 0.9980561200548816..1.002552290281314, xa 2.0000000006820118e-09, xb 0.0, T 0.0008967632
+  ff -40 3.162e-10 A semilla 5: flancos 18/18/18, a medias False, intervalos 0.9969901963036505..1.002682121036292, xa 2.0000000000314905e-09, xb 2.0000000006820118e-09, T 0.00028338393
+
+## sin corriente, ff 85
+  bajo: 0 flancos (a 0,3 o 0,9 V), salida 0
+  alto: 0 flancos (a 0,3 o 0,9 V), salida 0
+
+## contador a ritmo maximo: rango alto, 10 uA
+  tt 27: flanco 256 6.427133e-06, xa 6.431949e-06, flanco 257 6.452016e-06, xb no sube, periodo 2.487609e-08 -> bien
+  ss 85: flanco 256 6.883944e-06, xa 6.891644e-06, flanco 257 6.910634e-06, xb no sube, periodo 2.6671589999999997e-08 -> bien
+
+## testigos: decks de MISFIT-26 (sin histeresis) con la medida nueva
+  m_bajo_ff85_oos_3.1623e-10: flancos 18/18/18, a medias True, xa 9.99999999907325e-10, xb -0.000259619 -> fallo visto
+  m_bajo_ff-40_cal_1.0000e-10: flancos 18/16/16, a medias True, xa None, xb None -> fallo visto
+
+## fisico
+metricas: {'magic__drc_error__count': 0, 'design__lvs_error__count': 0, 'antenna__violating__nets': 0} | caja 0.0 0.0 46.92 46.24 | area 2169.5808 um2 | instancias 94
+celdas del lazo: 18 de 18; tipos distintos del RTL: ninguno
+redes del lazo con otro numero de conexiones: ninguna
+bufer, retardo o diodo fuera del lazo: ninguno
+avisos de doble conductor: ['reader2_loop.\\c2', 'reader2_slot.\\u_loop.c2']
+conductores multiples solo en c2: si
+H1 (cierra limpio): cumplida
+H2 (lazo intacto y sin buferes): cumplida
+ok: DRC-GDS reader2_unit violations=0 | Final result: Circuits match uniquely. | property errors: 0
+noX: DRC-GDS reader2_unit violations=0 | Final result: Netlists do not match. | property errors: 0
+noPRENL: DRC-GDS reader2_unit violations=0 | Final result: Netlists do not match. | property errors: 0
+noVDD: DRC-GDS reader2_unit violations=0 | Final result: Netlists do not match. | property errors: 0
+
+## Veredictos
+C1 (64 decks: 18 flancos a 0,3, 0,9 y 1,5 V, ningun pulso a medias): cumplida (64 de 64, se esperan 64); fallan: []
+C2 (64 decks: cada intervalo dentro de +-3 % de la media): cumplida (64 de 64, se esperan 64); fallan: []
+C3 (24 fuera de muestra dentro de +-3 %): cumplida (24 de 24, se esperan 24); fallan: []
+C4 (contador, 40 decks de rango bajo: xa y xb entre -1 y 20 ns tras los flancos 4 y 16): cumplida (40 de 40, se esperan 40); fallan: []
+C5 (desajuste, 20 chips-punto: sanos, regulares y con la cuenta bien): cumplida (20 de 20, se esperan 20); fallan: []
+C6 (sin corriente, ff 85: ningun flanco): cumplida
+C7 (ritmo maximo: xa tras el flanco 256, tt 27 y ss 85): cumplida
+C8 (testigos: la medida nueva ve el fallo de MISFIT-26 en los dos decks): cumplida
+C9 (Q frente al bloque extraido de MISFIT-26 dentro de +-10 %): cumplida (8 de 8, se esperan 8); fallan: []
+C10 (bloque limpio y lazo intacto; unidad limpia, LVS coincide, tres mutantes distintos; doble conductor solo en c2): cumplida
+C11 (reposo: q <= 0,2 V antes de EN en los 64): cumplida (64 de 64, se esperan 64); fallan: []
+tanda valida
+
+## E0: convergencia en el paso, 316 pA, paso 0,1 us frente a 0,03 us
+  tt 27: T 2.642059100e-04 frente a 2.639506700e-04, diferencia +0.0967 %, fino con 18 flancos, a medias False -> bien
+  ff -40: T 2.816062700e-04 frente a 2.817924600e-04, diferencia -0.0661 %, fino con 18 flancos, a medias False -> bien
+  ss 85: T 2.939096200e-04 frente a 2.938068400e-04, diferencia +0.0350 %, fino con 18 flancos, a medias False -> bien
+  ff 85: T 2.592808100e-04 frente a 2.594977900e-04, diferencia -0.0836 %, fino con 18 flancos, a medias False -> bien
+E0 (periodo igual dentro de 0,1 % y 18 flancos limpios con el paso fino, 4 esquinas): cumplida (4 de 4)
