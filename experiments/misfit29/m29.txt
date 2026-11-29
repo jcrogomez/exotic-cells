@@ -1,0 +1,98 @@
+
+## rango bajo · tt 27
+  Q = 83.69 fC (MISFIT-28: 83.61 fC, +0.10 %), IL = -0.176 pA, td = 0.57 ns; nodo minimo 0.755 V
+  fuera de muestra 3.162e-10 A: error +0.14 %, dispersion 0.22 %, intervalos 0.996..1.004
+  fuera de muestra 3.162e-09 A: error +0.13 %, dispersion 0.12 %, intervalos 0.998..1.002
+  fuera de muestra 1.000e-07 A: error -0.16 %, dispersion 0.23 %, intervalos 0.996..1.003
+
+## rango bajo · ff -40
+  Q = 89.19 fC (MISFIT-28: 89.12 fC, +0.09 %), IL = -0.006 pA, td = -0.09 ns; nodo minimo 0.709 V
+  fuera de muestra 3.162e-10 A: error +0.11 %, dispersion 0.26 %, intervalos 0.995..1.004
+  fuera de muestra 3.162e-09 A: error +0.07 %, dispersion 0.24 %, intervalos 0.995..1.004
+  fuera de muestra 1.000e-07 A: error -0.07 %, dispersion 0.26 %, intervalos 0.995..1.004
+
+## rango bajo · ss 85
+  Q = 95.82 fC (MISFIT-28: 95.88 fC, -0.06 %), IL = -6.002 pA, td = 1.53 ns; nodo minimo 0.796 V
+  fuera de muestra 3.162e-10 A: error +1.19 %, dispersion 0.15 %, intervalos 0.999..1.003
+  fuera de muestra 3.162e-09 A: error +0.13 %, dispersion 0.14 %, intervalos 0.997..1.002
+  fuera de muestra 1.000e-07 A: error -0.20 %, dispersion 0.11 %, intervalos 0.998..1.002
+
+## rango bajo · ff 85
+  Q = 81.56 fC (MISFIT-28: 81.46 fC, +0.12 %), IL = +2.198 pA, td = 0.32 ns; nodo minimo 0.750 V
+  fuera de muestra 3.162e-10 A: error -0.01 %, dispersion 0.24 %, intervalos 0.996..1.003
+  fuera de muestra 3.162e-09 A: error -0.04 %, dispersion 0.19 %, intervalos 0.998..1.003
+  fuera de muestra 1.000e-07 A: error +0.02 %, dispersion 0.29 %, intervalos 0.993..1.004
+
+## rango alto · tt 27
+  Q = 190.40 fC (MISFIT-28: 189.72 fC, +0.36 %), IL = -19.697 pA, td = 5.90 ns; nodo minimo 0.679 V
+  fuera de muestra 3.162e-08 A: error -0.19 %, dispersion 0.02 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.51 %, dispersion 0.07 %, intervalos 0.999..1.001
+  fuera de muestra 3.162e-06 A: error -0.75 %, dispersion 0.17 %, intervalos 0.998..1.002
+
+## rango alto · ff -40
+  Q = 203.28 fC (MISFIT-28: 202.59 fC, +0.34 %), IL = -8.179 pA, td = 4.66 ns; nodo minimo 0.662 V
+  fuera de muestra 3.162e-08 A: error -0.22 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.40 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -0.54 %, dispersion 0.04 %, intervalos 0.999..1.000
+
+## rango alto · ss 85
+  Q = 178.52 fC (MISFIT-28: 177.94 fC, +0.33 %), IL = -51.587 pA, td = 8.89 ns; nodo minimo 0.668 V
+  fuera de muestra 3.162e-08 A: error -0.06 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.85 %, dispersion 0.02 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -1.33 %, dispersion 0.13 %, intervalos 0.998..1.002
+
+## rango alto · ff 85
+  Q = 196.14 fC (MISFIT-28: 195.46 fC, +0.35 %), IL = -10.775 pA, td = 4.19 ns; nodo minimo 0.716 V
+  fuera de muestra 3.162e-08 A: error -0.24 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 1.000e-06 A: error -0.37 %, dispersion 0.01 %, intervalos 1.000..1.000
+  fuera de muestra 3.162e-06 A: error -0.51 %, dispersion 0.02 %, intervalos 1.000..1.000
+
+## puesto 6 frente a puesto 0
+  bajo tt 27: +0.090 % (tope 1.0 %), sano True -> bien
+  alto tt 27: +0.030 % (tope 0.5 %), sano True -> bien
+  bajo ff -40: +0.026 % (tope 1.0 %), sano True -> bien
+  alto ff -40: +0.020 % (tope 0.5 %), sano True -> bien
+  bajo ss 85: +0.053 % (tope 1.0 %), sano True -> bien
+  alto ss 85: -0.004 % (tope 0.5 %), sano True -> bien
+  bajo ff 85: -0.241 % (tope 1.0 %), sano True -> bien
+  alto ff 85: +0.010 % (tope 0.5 %), sano True -> bien
+
+## seleccion: 3,16 nA en el puesto 1 sin seleccionar
+  tt 27: 0 flancos (a 0,3 o 0,9 V), nodo minimo 1.79966, salida 0 -> bien
+  ff -40: 0 flancos (a 0,3 o 0,9 V), nodo minimo 1.799393, salida 0 -> bien
+  ss 85: 0 flancos (a 0,3 o 0,9 V), nodo minimo 1.799271, salida 0 -> bien
+  ff 85: 0 flancos (a 0,3 o 0,9 V), nodo minimo 1.655358, salida 0 -> bien
+
+## testigo: +2 fF en el nodo, rango alto, 1 uA
+  tt 27: Q +1.096 % -> bien
+  ss 85: Q +1.027 % -> bien
+
+## convergencia en el paso, rango alto, 1 uA, paso tres veces menor
+  tt 27: -0.0203 %, sano True -> bien
+  ff -40: -0.0118 %, sano True -> bien
+  ss 85: +0.0854 %, sano True -> bien
+  ff 85: +0.0122 %, sano True -> bien
+
+## fisico
+ok: DRC-GDS reader2_macro violations=0 | Final result: Circuits match uniquely. | pins:  | property errors: 0
+noX: DRC-GDS reader2_macro violations=0 | Final result: Netlists do not match. | pins:  | property errors: 0
+noGND: DRC-GDS reader2_macro violations=0 | Final result: Circuits match uniquely. | pins:  | property errors: 0
+selcruz: DRC-GDS reader2_macro violations=0 | Final result: Top level cell failed pin matching. | pins:  | property errors: 0
+masa, corte none: Final result: Circuits match uniquely.
+masa, corte matriz: Final result: Netlists do not match.
+masa, corte fe: Final result: Netlists do not match.
+
+## Veredictos
+D1 (macro: 0 violaciones y LVS coincide): cumplida
+D2 (noX y noGND: LVS distinto): FALSA
+D3 (selcruz: el LVS lo marca): cumplida
+D4 (48 decks sanos y regulares, contador en 24, 24 lecturas dentro de +-3 %): cumplida (comprobaciones {'sano': 48, 'regular': 48, 'contador': 24, 'lectura': 24}); fallan: []
+D5 (puesto 6 frente a puesto 0): cumplida (8 de 8)
+D6 (puesto sin seleccionar: ningun flanco): cumplida (4 de 4)
+D7 (Q frente a MISFIT-28: alto +0,1..+2,5 %, bajo +-1,0 %): cumplida (8 de 8): bajo tt 27 +0.10, bajo ff -40 +0.09, bajo ss 85 -0.06, bajo ff 85 +0.12, alto tt 27 +0.36, alto ff -40 +0.34, alto ss 85 +0.33, alto ff 85 +0.35
+D8 (testigo +2 fF: Q alto +0,7..+1,6 %): cumplida (2 de 2)
+D9 (rango alto, paso tres veces menor: periodo dentro de 0,1 %): cumplida (4 de 4)
+M1 (copia sin tomas: coincide): cumplida
+M2 (masa de la matriz cortada: distinto): cumplida
+M3 (masa de la parte analogica cortada: distinto): cumplida
+tanda valida

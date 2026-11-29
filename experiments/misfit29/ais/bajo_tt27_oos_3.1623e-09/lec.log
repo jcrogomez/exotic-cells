@@ -1,0 +1,307 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+Warning: sky130_fd_pr__model__parasitic__diode_ps2nw: IKR too small - model effect disabled!
+Warning: sky130_fd_pr__diode_pd2nw_05v5: IKR too small - model effect disabled!
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * misfit-29: macro (lector 2 + matriz xc20w) extraido, rango bajo, caso oos, i = 3.1623e-09 a, tt 27 c, puesto 1 sin seleccionar
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00 Reference value :  1.63840e-07 Reference value :  1.76384e-06 Reference value :  2.00055e-06 Reference value :  2.00075e-06 Reference value :  2.00115e-06 Reference value :  2.00149e-06 Reference value :  2.00991e-06 Reference value :  2.83347e-06 Reference value :  4.13347e-06 Reference value :  5.43347e-06 Reference value :  6.73347e-06 Reference value :  8.03347e-06 Reference value :  9.43347e-06 Reference value :  1.06335e-05 Reference value :  1.19335e-05 Reference value :  1.32335e-05 Reference value :  1.45335e-05 Reference value :  1.58335e-05 Reference value :  1.71335e-05 Reference value :  1.84335e-05 Reference value :  1.97335e-05 Reference value :  2.10335e-05 Reference value :  2.24335e-05 Reference value :  2.36335e-05 Reference value :  2.49335e-05 Reference value :  2.60335e-05 Reference value :  2.73335e-05 Reference value :  2.86335e-05 Reference value :  2.99335e-05 Reference value :  3.12335e-05 Reference value :  3.25335e-05 Reference value :  3.37335e-05 Reference value :  3.50335e-05 Reference value :  3.63335e-05 Reference value :  3.76335e-05 Reference value :  3.90335e-05 Reference value :  4.03335e-05 Reference value :  4.16335e-05 Reference value :  4.29335e-05 Reference value :  4.42335e-05 Reference value :  4.55335e-05 Reference value :  4.68335e-05 Reference value :  4.81335e-05 Reference value :  4.94335e-05 Reference value :  5.07335e-05 Reference value :  5.20335e-05 Reference value :  5.32335e-05 Reference value :  5.45335e-05 Reference value :  5.58335e-05 Reference value :  5.71335e-05 Reference value :  5.84335e-05 Reference value :  5.96335e-05 Reference value :  6.09335e-05 Reference value :  6.22335e-05 Reference value :  6.35335e-05 Reference value :  6.48335e-05 Reference value :  6.61335e-05 Reference value :  6.74335e-05 Reference value :  6.87335e-05 Reference value :  7.00335e-05 Reference value :  7.13335e-05 Reference value :  7.26335e-05 Reference value :  7.39335e-05 Reference value :  7.52335e-05 Reference value :  7.65335e-05 Reference value :  7.78335e-05 Reference value :  7.90335e-05 Reference value :  8.03335e-05 Reference value :  8.16335e-05 Reference value :  8.29335e-05 Reference value :  8.42335e-05 Reference value :  8.54335e-05 Reference value :  8.68335e-05 Reference value :  8.81335e-05 Reference value :  8.94335e-05 Reference value :  9.07335e-05 Reference value :  9.20335e-05 Reference value :  9.32335e-05 Reference value :  9.46335e-05 Reference value :  9.60335e-05 Reference value :  9.74335e-05 Reference value :  9.86335e-05 Reference value :  1.00033e-04 Reference value :  1.01333e-04 Reference value :  1.02633e-04 Reference value :  1.03933e-04 Reference value :  1.05233e-04 Reference value :  1.06533e-04 Reference value :  1.07833e-04 Reference value :  1.09133e-04 Reference value :  1.10433e-04 Reference value :  1.11833e-04 Reference value :  1.13133e-04 Reference value :  1.14433e-04 Reference value :  1.15733e-04 Reference value :  1.17033e-04 Reference value :  1.18333e-04 Reference value :  1.19733e-04 Reference value :  1.21033e-04 Reference value :  1.22333e-04 Reference value :  1.23633e-04 Reference value :  1.24933e-04 Reference value :  1.26233e-04 Reference value :  1.27533e-04 Reference value :  1.28833e-04 Reference value :  1.30133e-04 Reference value :  1.31433e-04 Reference value :  1.32733e-04 Reference value :  1.34033e-04 Reference value :  1.35333e-04 Reference value :  1.36633e-04 Reference value :  1.37833e-04 Reference value :  1.39133e-04 Reference value :  1.40333e-04 Reference value :  1.41533e-04 Reference value :  1.42833e-04 Reference value :  1.44133e-04 Reference value :  1.45433e-04 Reference value :  1.46833e-04 Reference value :  1.48133e-04 Reference value :  1.49433e-04 Reference value :  1.50733e-04 Reference value :  1.52033e-04 Reference value :  1.53333e-04 Reference value :  1.54633e-04 Reference value :  1.55933e-04 Reference value :  1.57233e-04 Reference value :  1.58533e-04 Reference value :  1.59833e-04 Reference value :  1.61133e-04 Reference value :  1.62433e-04 Reference value :  1.63733e-04 Reference value :  1.65033e-04 Reference value :  1.66233e-04 Reference value :  1.67433e-04 Reference value :  1.68733e-04 Reference value :  1.70033e-04 Reference value :  1.71333e-04 Reference value :  1.72633e-04 Reference value :  1.73933e-04 Reference value :  1.75233e-04 Reference value :  1.76633e-04 Reference value :  1.77933e-04 Reference value :  1.79233e-04 Reference value :  1.80533e-04 Reference value :  1.81833e-04 Reference value :  1.83233e-04 Reference value :  1.84633e-04 Reference value :  1.85933e-04 Reference value :  1.87233e-04 Reference value :  1.88533e-04 Reference value :  1.89833e-04 Reference value :  1.91133e-04 Reference value :  1.92433e-04 Reference value :  1.93733e-04 Reference value :  1.95033e-04 Reference value :  1.96233e-04 Reference value :  1.97433e-04 Reference value :  1.98733e-04 Reference value :  2.00033e-04 Reference value :  2.01333e-04 Reference value :  2.02633e-04 Reference value :  2.03933e-04 Reference value :  2.05233e-04 Reference value :  2.06533e-04 Reference value :  2.07833e-04 Reference value :  2.09133e-04 Reference value :  2.10433e-04 Reference value :  2.11633e-04 Reference value :  2.12933e-04 Reference value :  2.14233e-04 Reference value :  2.15533e-04 Reference value :  2.16833e-04 Reference value :  2.18133e-04 Reference value :  2.19433e-04 Reference value :  2.20733e-04 Reference value :  2.22033e-04 Reference value :  2.23333e-04 Reference value :  2.24633e-04 Reference value :  2.25933e-04 Reference value :  2.27233e-04 Reference value :  2.28433e-04 Reference value :  2.29633e-04 Reference value :  2.30933e-04 Reference value :  2.32233e-04 Reference value :  2.33433e-04 Reference value :  2.34733e-04 Reference value :  2.36033e-04 Reference value :  2.37333e-04 Reference value :  2.38633e-04 Reference value :  2.39933e-04 Reference value :  2.41233e-04 Reference value :  2.42533e-04 Reference value :  2.43833e-04 Reference value :  2.45133e-04 Reference value :  2.46433e-04 Reference value :  2.47733e-04 Reference value :  2.49033e-04 Reference value :  2.50433e-04 Reference value :  2.51633e-04 Reference value :  2.52833e-04 Reference value :  2.54133e-04 Reference value :  2.55333e-04 Reference value :  2.56633e-04 Reference value :  2.58033e-04 Reference value :  2.59333e-04 Reference value :  2.60433e-04 Reference value :  2.61733e-04 Reference value :  2.63033e-04 Reference value :  2.64333e-04 Reference value :  2.65633e-04 Reference value :  2.66833e-04 Reference value :  2.68133e-04 Reference value :  2.69433e-04 Reference value :  2.70833e-04 Reference value :  2.72133e-04 Reference value :  2.73433e-04 Reference value :  2.74733e-04 Reference value :  2.76033e-04 Reference value :  2.77333e-04 Reference value :  2.78533e-04 Reference value :  2.79833e-04 Reference value :  2.81133e-04 Reference value :  2.82433e-04 Reference value :  2.83733e-04 Reference value :  2.85033e-04 Reference value :  2.86333e-04 Reference value :  2.87633e-04 Reference value :  2.88933e-04 Reference value :  2.90233e-04 Reference value :  2.91533e-04 Reference value :  2.92833e-04 Reference value :  2.94133e-04 Reference value :  2.95433e-04 Reference value :  2.96833e-04 Reference value :  2.98133e-04 Reference value :  2.99433e-04 Reference value :  3.00833e-04 Reference value :  3.02133e-04 Reference value :  3.03433e-04 Reference value :  3.04733e-04 Reference value :  3.06033e-04 Reference value :  3.07433e-04 Reference value :  3.08833e-04 Reference value :  3.10133e-04 Reference value :  3.11333e-04 Reference value :  3.12633e-04 Reference value :  3.13933e-04 Reference value :  3.15233e-04 Reference value :  3.16533e-04 Reference value :  3.17833e-04 Reference value :  3.18933e-04 Reference value :  3.20033e-04 Reference value :  3.21233e-04 Reference value :  3.22533e-04 Reference value :  3.23733e-04 Reference value :  3.25033e-04 Reference value :  3.26333e-04 Reference value :  3.27633e-04 Reference value :  3.28933e-04 Reference value :  3.30333e-04 Reference value :  3.31633e-04 Reference value :  3.32933e-04 Reference value :  3.34033e-04 Reference value :  3.35333e-04 Reference value :  3.36533e-04 Reference value :  3.37833e-04 Reference value :  3.39133e-04 Reference value :  3.40433e-04 Reference value :  3.41733e-04 Reference value :  3.42933e-04 Reference value :  3.43933e-04 Reference value :  3.45033e-04 Reference value :  3.46033e-04 Reference value :  3.47133e-04 Reference value :  3.48333e-04 Reference value :  3.49533e-04 Reference value :  3.50833e-04 Reference value :  3.52133e-04 Reference value :  3.53433e-04 Reference value :  3.54633e-04 Reference value :  3.55933e-04 Reference value :  3.57133e-04 Reference value :  3.58333e-04 Reference value :  3.59633e-04 Reference value :  3.60933e-04 Reference value :  3.62233e-04 Reference value :  3.63433e-04 Reference value :  3.64733e-04 Reference value :  3.65933e-04 Reference value :  3.67133e-04 Reference value :  3.68233e-04 Reference value :  3.69433e-04 Reference value :  3.70633e-04 Reference value :  3.71833e-04 Reference value :  3.73133e-04 Reference value :  3.74433e-04 Reference value :  3.75733e-04 Reference value :  3.76933e-04 Reference value :  3.78233e-04 Reference value :  3.79533e-04 Reference value :  3.80733e-04 Reference value :  3.81733e-04 Reference value :  3.82833e-04 Reference value :  3.83833e-04 Reference value :  3.85033e-04 Reference value :  3.86033e-04 Reference value :  3.87233e-04 Reference value :  3.88433e-04 Reference value :  3.89733e-04 Reference value :  3.91033e-04 Reference value :  3.92333e-04 Reference value :  3.93433e-04 Reference value :  3.94633e-04 Reference value :  3.95833e-04 Reference value :  3.97033e-04 Reference value :  3.98333e-04 Reference value :  3.99633e-04 Reference value :  4.00933e-04 Reference value :  4.02233e-04 Reference value :  4.03533e-04 Reference value :  4.04833e-04 Reference value :  4.06033e-04 Reference value :  4.07333e-04 Reference value :  4.08633e-04 Reference value :  4.09933e-04 Reference value :  4.11233e-04 Reference value :  4.12533e-04 Reference value :  4.13733e-04 Reference value :  4.14833e-04 Reference value :  4.15933e-04 Reference value :  4.17033e-04 Reference value :  4.18133e-04 Reference value :  4.19233e-04 Reference value :  4.20433e-04 Reference value :  4.21733e-04 Reference value :  4.23033e-04 Reference value :  4.24233e-04 Reference value :  4.25533e-04 Reference value :  4.26833e-04 Reference value :  4.28133e-04 Reference value :  4.29433e-04 Reference value :  4.30733e-04 Reference value :  4.32033e-04 Reference value :  4.33333e-04 Reference value :  4.34533e-04 Reference value :  4.35833e-04 Reference value :  4.36833e-04 Reference value :  4.37733e-04 Reference value :  4.38633e-04 Reference value :  4.39533e-04 Reference value :  4.40233e-04 Reference value :  4.40833e-04 Reference value :  4.41533e-04 Reference value :  4.42533e-04 Reference value :  4.43233e-04 Reference value :  4.44233e-04 Reference value :  4.45333e-04 Reference value :  4.46033e-04 Reference value :  4.46933e-04 Reference value :  4.47733e-04 Reference value :  4.48533e-04 Reference value :  4.49533e-04 Reference value :  4.50533e-04 Reference value :  4.51433e-04 Reference value :  4.52633e-04 Reference value :  4.53833e-04 Reference value :  4.55133e-04 Reference value :  4.56233e-04 Reference value :  4.57533e-04 Reference value :  4.58733e-04 Reference value :  4.59933e-04 Reference value :  4.61233e-04 Reference value :  4.62433e-04 Reference value :  4.63533e-04 Reference value :  4.64833e-04 Reference value :  4.66133e-04 Reference value :  4.67433e-04 Reference value :  4.68733e-04 Reference value :  4.70033e-04 Reference value :  4.71233e-04 Reference value :  4.72033e-04 Reference value :  4.73033e-04 Reference value :  4.74033e-04 Reference value :  4.75333e-04 Reference value :  4.76633e-04 Reference value :  4.77833e-04 Reference value :  4.79033e-04 Reference value :  4.80233e-04 Reference value :  4.81433e-04 Reference value :  4.82533e-04 Reference value :  4.83733e-04 Reference value :  4.84733e-04 Reference value :  4.85833e-04 Reference value :  4.86833e-04 Reference value :  4.88033e-04 Reference value :  4.89133e-04 Reference value :  4.90333e-04 Reference value :  4.91433e-04 Reference value :  4.92633e-04 Reference value :  4.93933e-04 Reference value :  4.95133e-04 Reference value :  4.96433e-04 Reference value :  4.97633e-04 Reference value :  4.98833e-04 Reference value :  5.00033e-04 Reference value :  5.01133e-04 Reference value :  5.02233e-04 Reference value :  5.03433e-04 Reference value :  5.04633e-04 Reference value :  5.05833e-04 Reference value :  5.07133e-04 Reference value :  5.08433e-04 Reference value :  5.09633e-04 Reference value :  5.10833e-04 Reference value :  5.12133e-04 Reference value :  5.13333e-04 Reference value :  5.14533e-04 Reference value :  5.15733e-04 Reference value :  5.16933e-04 Reference value :  5.18133e-04 Reference value :  5.19333e-04 Reference value :  5.20333e-04 Reference value :  5.21533e-04 Reference value :  5.22733e-04 Reference value :  5.23833e-04 Reference value :  5.25033e-04 Reference value :  5.26233e-04 Reference value :  5.27333e-04 Reference value :  5.28433e-04 Reference value :  5.29633e-04 Reference value :  5.30833e-04 Reference value :  5.32033e-04 Reference value :  5.33033e-04 Reference value :  5.34033e-04 Reference value :  5.35133e-04 Reference value :  5.36133e-04 Reference value :  5.37133e-04 Reference value :  5.38233e-04 Reference value :  5.39533e-04 Reference value :  5.40833e-04 Reference value :  5.42133e-04 Reference value :  5.43433e-04 Reference value :  5.44633e-04 Reference value :  5.45733e-04 Reference value :  5.46333e-04 Reference value :  5.47433e-04 Reference value :  5.48533e-04 Reference value :  5.49733e-04 Reference value :  5.50833e-04 Reference value :  5.51933e-04 Reference value :  5.53033e-04 Reference value :  5.54133e-04 Reference value :  5.55233e-04 Reference value :  5.56433e-04 Reference value :  5.57633e-04 Reference value :  5.58833e-04 Reference value :  5.60033e-04 Reference value :  5.61233e-04 Reference value :  5.62433e-04 Reference value :  5.63633e-04 Reference value :  5.64933e-04 Reference value :  5.66233e-04 Reference value :  5.67433e-04 Reference value :  5.68633e-04 Reference value :  5.69833e-04 Reference value :  5.71033e-04 Reference value :  5.72233e-04 Reference value :  5.73433e-04 Reference value :  5.74633e-04 Reference value :  5.75833e-04 Reference value :  5.77033e-04 Reference value :  5.78233e-04 Reference value :  5.79333e-04 Reference value :  5.80433e-04 Reference value :  5.81633e-04 Reference value :  5.82833e-04 Reference value :  5.83933e-04 Reference value :  5.85233e-04 Reference value :  5.86433e-04 Reference value :  5.87533e-04 Reference value :  5.88733e-04 Reference value :  5.90033e-04 Reference value :  5.91233e-04 Reference value :  5.92533e-04 Reference value :  5.93833e-04 Reference value :  5.94833e-04 Reference value :  5.95933e-04 Reference value :  5.96833e-04 Reference value :  5.97833e-04 Reference value :  5.98833e-04 Reference value :  6.00033e-04 Reference value :  6.01133e-04 Reference value :  6.02033e-04 Reference value :  6.03033e-04 Reference value :  6.04033e-04 Reference value :  6.05133e-04 Reference value :  6.06133e-04 Reference value :  6.07333e-04 Reference value :  6.08433e-04 Reference value :  6.09633e-04 Reference value :  6.10833e-04 Reference value :  6.11833e-04 Reference value :  6.13033e-04 Reference value :  6.14233e-04 Reference value :  6.15433e-04 Reference value :  6.16733e-04 Reference value :  6.18033e-04 Reference value :  6.19233e-04 Reference value :  6.20433e-04 Reference value :  6.21633e-04 Reference value :  6.22833e-04 Reference value :  6.24033e-04 Reference value :  6.25333e-04 Reference value :  6.26633e-04 Reference value :  6.27933e-04 Reference value :  6.29233e-04 Reference value :  6.30533e-04 Reference value :  6.31833e-04 Reference value :  6.33133e-04 Reference value :  6.34433e-04 Reference value :  6.35833e-04 Reference value :  6.37133e-04 Reference value :  6.38433e-04 Reference value :  6.39633e-04 Reference value :  6.40833e-04 Reference value :  6.42033e-04 Reference value :  6.43333e-04 Reference value :  6.44633e-04 Reference value :  6.45933e-04 Reference value :  6.47233e-04 Reference value :  6.48533e-04 Reference value :  6.49833e-04 Reference value :  6.51133e-04 Reference value :  6.52433e-04 Reference value :  6.53733e-04 Reference value :  6.54933e-04 Reference value :  6.56233e-04 Reference value :  6.57533e-04 Reference value :  6.58733e-04 Reference value :  6.59933e-04 Reference value :  6.61233e-04 Reference value :  6.62433e-04 Reference value :  6.63733e-04 Reference value :  6.64933e-04 Reference value :  6.66233e-04 Reference value :  6.67433e-04 Reference value :  6.68733e-04 Reference value :  6.70033e-04 Reference value :  6.71233e-04 Reference value :  6.72333e-04 Reference value :  6.73433e-04 Reference value :  6.74633e-04 Reference value :  6.75633e-04 Reference value :  6.76633e-04 Reference value :  6.77833e-04 Reference value :  6.79233e-04 Reference value :  6.80433e-04 Reference value :  6.81733e-04 Reference value :  6.82933e-04 Reference value :  6.84033e-04 Reference value :  6.85133e-04 Reference value :  6.86233e-04 Reference value :  6.87433e-04 Reference value :  6.88733e-04 Reference value :  6.89933e-04 Reference value :  6.91233e-04 Reference value :  6.92633e-04 Reference value :  6.93933e-04 Reference value :  6.95233e-04 Reference value :  6.96533e-04 Reference value :  6.97833e-04 Reference value :  6.99033e-04 Reference value :  7.00433e-04 Reference value :  7.01733e-04 Reference value :  7.03033e-04 Reference value :  7.04333e-04 Reference value :  7.05633e-04 Reference value :  7.06933e-04 Reference value :  7.08233e-04 Reference value :  7.09633e-04 Reference value :  7.11033e-04 Reference value :  7.12433e-04 Reference value :  7.13833e-04 Reference value :  7.15233e-04 Reference value :  7.16533e-04 Reference value :  7.17833e-04 Reference value :  7.19233e-04 Reference value :  7.20533e-04 Reference value :  7.21833e-04 Reference value :  7.23133e-04 Reference value :  7.24433e-04 Reference value :  7.25733e-04 Reference value :  7.27033e-04 Reference value :  7.28433e-04 Reference value :  7.29833e-04 Reference value :  7.31233e-04 Reference value :  7.32633e-04 Reference value :  7.34033e-04 Reference value :  7.35433e-04 Reference value :  7.36633e-04 Reference value :  7.37933e-04 Reference value :  7.39333e-04 Reference value :  7.40633e-04 Reference value :  7.41933e-04 Reference value :  7.43233e-04 Reference value :  7.44633e-04 Reference value :  7.45833e-04 Reference value :  7.47233e-04 Reference value :  7.48533e-04 Reference value :  7.49833e-04 Reference value :  7.51233e-04 Reference value :  7.52633e-04 Reference value :  7.53933e-04 Reference value :  7.55233e-04 Reference value :  7.56633e-04 Reference value :  7.58033e-04 Reference value :  7.59433e-04 Reference value :  7.60833e-04 Reference value :  7.62133e-04 Reference value :  7.63433e-04 Reference value :  7.64833e-04 Reference value :  7.66233e-04 Reference value :  7.67533e-04 Reference value :  7.68833e-04 Reference value :  7.70233e-04 Reference value :  7.71533e-04 Reference value :  7.72833e-04 Reference value :  7.74233e-04 Reference value :  7.75633e-04 Reference value :  7.76933e-04 Reference value :  7.78233e-04 Reference value :  7.79533e-04 Reference value :  7.80833e-04 Reference value :  7.82233e-04 Reference value :  7.83633e-04 Reference value :  7.84840e-04
+No. of Data Rows : 7902
+T0 2.000000e-06
+
+Error: measure  ed1  when(WHEN) : out of interval
+Warning from checkvalid: vector ed1 is not available or has zero length.
+ meas tran ed1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=1 failed!
+
+
+Error: measure  el1  when(WHEN) : out of interval
+Warning from checkvalid: vector el1 is not available or has zero length.
+ meas tran el1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=1 failed!
+
+
+Error: measure  eh1  when(WHEN) : out of interval
+Warning from checkvalid: vector eh1 is not available or has zero length.
+ meas tran eh1 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=1 failed!
+
+
+Error: measure  ed2  when(WHEN) : out of interval
+Warning from checkvalid: vector ed2 is not available or has zero length.
+ meas tran ed2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=2 failed!
+
+
+Error: measure  el2  when(WHEN) : out of interval
+Warning from checkvalid: vector el2 is not available or has zero length.
+ meas tran el2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=2 failed!
+
+
+Error: measure  eh2  when(WHEN) : out of interval
+Warning from checkvalid: vector eh2 is not available or has zero length.
+ meas tran eh2 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=2 failed!
+
+
+Error: measure  ed3  when(WHEN) : out of interval
+Warning from checkvalid: vector ed3 is not available or has zero length.
+ meas tran ed3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=3 failed!
+
+
+Error: measure  el3  when(WHEN) : out of interval
+Warning from checkvalid: vector el3 is not available or has zero length.
+ meas tran el3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=3 failed!
+
+
+Error: measure  eh3  when(WHEN) : out of interval
+Warning from checkvalid: vector eh3 is not available or has zero length.
+ meas tran eh3 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=3 failed!
+
+
+Error: measure  ed4  when(WHEN) : out of interval
+Warning from checkvalid: vector ed4 is not available or has zero length.
+ meas tran ed4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=4 failed!
+
+
+Error: measure  el4  when(WHEN) : out of interval
+Warning from checkvalid: vector el4 is not available or has zero length.
+ meas tran el4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=4 failed!
+
+
+Error: measure  eh4  when(WHEN) : out of interval
+Warning from checkvalid: vector eh4 is not available or has zero length.
+ meas tran eh4 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=4 failed!
+
+
+Error: measure  ed5  when(WHEN) : out of interval
+Warning from checkvalid: vector ed5 is not available or has zero length.
+ meas tran ed5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=5 failed!
+
+
+Error: measure  el5  when(WHEN) : out of interval
+Warning from checkvalid: vector el5 is not available or has zero length.
+ meas tran el5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=5 failed!
+
+
+Error: measure  eh5  when(WHEN) : out of interval
+Warning from checkvalid: vector eh5 is not available or has zero length.
+ meas tran eh5 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=5 failed!
+
+
+Error: measure  ed6  when(WHEN) : out of interval
+Warning from checkvalid: vector ed6 is not available or has zero length.
+ meas tran ed6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=6 failed!
+
+
+Error: measure  el6  when(WHEN) : out of interval
+Warning from checkvalid: vector el6 is not available or has zero length.
+ meas tran el6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=6 failed!
+
+
+Error: measure  eh6  when(WHEN) : out of interval
+Warning from checkvalid: vector eh6 is not available or has zero length.
+ meas tran eh6 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=6 failed!
+
+
+Error: measure  ed7  when(WHEN) : out of interval
+Warning from checkvalid: vector ed7 is not available or has zero length.
+ meas tran ed7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=7 failed!
+
+
+Error: measure  el7  when(WHEN) : out of interval
+Warning from checkvalid: vector el7 is not available or has zero length.
+ meas tran el7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=7 failed!
+
+
+Error: measure  eh7  when(WHEN) : out of interval
+Warning from checkvalid: vector eh7 is not available or has zero length.
+ meas tran eh7 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=7 failed!
+
+
+Error: measure  ed8  when(WHEN) : out of interval
+Warning from checkvalid: vector ed8 is not available or has zero length.
+ meas tran ed8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=8 failed!
+
+
+Error: measure  el8  when(WHEN) : out of interval
+Warning from checkvalid: vector el8 is not available or has zero length.
+ meas tran el8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=8 failed!
+
+
+Error: measure  eh8  when(WHEN) : out of interval
+Warning from checkvalid: vector eh8 is not available or has zero length.
+ meas tran eh8 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=8 failed!
+
+
+Error: measure  ed9  when(WHEN) : out of interval
+Warning from checkvalid: vector ed9 is not available or has zero length.
+ meas tran ed9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=9 failed!
+
+
+Error: measure  el9  when(WHEN) : out of interval
+Warning from checkvalid: vector el9 is not available or has zero length.
+ meas tran el9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=9 failed!
+
+
+Error: measure  eh9  when(WHEN) : out of interval
+Warning from checkvalid: vector eh9 is not available or has zero length.
+ meas tran eh9 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=9 failed!
+
+
+Error: measure  ed10  when(WHEN) : out of interval
+Warning from checkvalid: vector ed10 is not available or has zero length.
+ meas tran ed10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=10 failed!
+
+
+Error: measure  el10  when(WHEN) : out of interval
+Warning from checkvalid: vector el10 is not available or has zero length.
+ meas tran el10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=10 failed!
+
+
+Error: measure  eh10  when(WHEN) : out of interval
+Warning from checkvalid: vector eh10 is not available or has zero length.
+ meas tran eh10 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=10 failed!
+
+
+Error: measure  ed11  when(WHEN) : out of interval
+Warning from checkvalid: vector ed11 is not available or has zero length.
+ meas tran ed11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=11 failed!
+
+
+Error: measure  el11  when(WHEN) : out of interval
+Warning from checkvalid: vector el11 is not available or has zero length.
+ meas tran el11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=11 failed!
+
+
+Error: measure  eh11  when(WHEN) : out of interval
+Warning from checkvalid: vector eh11 is not available or has zero length.
+ meas tran eh11 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=11 failed!
+
+
+Error: measure  ed12  when(WHEN) : out of interval
+Warning from checkvalid: vector ed12 is not available or has zero length.
+ meas tran ed12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=12 failed!
+
+
+Error: measure  el12  when(WHEN) : out of interval
+Warning from checkvalid: vector el12 is not available or has zero length.
+ meas tran el12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=12 failed!
+
+
+Error: measure  eh12  when(WHEN) : out of interval
+Warning from checkvalid: vector eh12 is not available or has zero length.
+ meas tran eh12 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=12 failed!
+
+
+Error: measure  ed13  when(WHEN) : out of interval
+Warning from checkvalid: vector ed13 is not available or has zero length.
+ meas tran ed13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=13 failed!
+
+
+Error: measure  el13  when(WHEN) : out of interval
+Warning from checkvalid: vector el13 is not available or has zero length.
+ meas tran el13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=13 failed!
+
+
+Error: measure  eh13  when(WHEN) : out of interval
+Warning from checkvalid: vector eh13 is not available or has zero length.
+ meas tran eh13 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=13 failed!
+
+
+Error: measure  ed14  when(WHEN) : out of interval
+Warning from checkvalid: vector ed14 is not available or has zero length.
+ meas tran ed14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=14 failed!
+
+
+Error: measure  el14  when(WHEN) : out of interval
+Warning from checkvalid: vector el14 is not available or has zero length.
+ meas tran el14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=14 failed!
+
+
+Error: measure  eh14  when(WHEN) : out of interval
+Warning from checkvalid: vector eh14 is not available or has zero length.
+ meas tran eh14 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=14 failed!
+
+
+Error: measure  ed15  when(WHEN) : out of interval
+Warning from checkvalid: vector ed15 is not available or has zero length.
+ meas tran ed15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=15 failed!
+
+
+Error: measure  el15  when(WHEN) : out of interval
+Warning from checkvalid: vector el15 is not available or has zero length.
+ meas tran el15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=15 failed!
+
+
+Error: measure  eh15  when(WHEN) : out of interval
+Warning from checkvalid: vector eh15 is not available or has zero length.
+ meas tran eh15 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=15 failed!
+
+
+Error: measure  ed16  when(WHEN) : out of interval
+Warning from checkvalid: vector ed16 is not available or has zero length.
+ meas tran ed16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=16 failed!
+
+
+Error: measure  el16  when(WHEN) : out of interval
+Warning from checkvalid: vector el16 is not available or has zero length.
+ meas tran el16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=16 failed!
+
+
+Error: measure  eh16  when(WHEN) : out of interval
+Warning from checkvalid: vector eh16 is not available or has zero length.
+ meas tran eh16 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=16 failed!
+
+
+Error: measure  ed17  when(WHEN) : out of interval
+Warning from checkvalid: vector ed17 is not available or has zero length.
+ meas tran ed17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=17 failed!
+
+
+Error: measure  el17  when(WHEN) : out of interval
+Warning from checkvalid: vector el17 is not available or has zero length.
+ meas tran el17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=17 failed!
+
+
+Error: measure  eh17  when(WHEN) : out of interval
+Warning from checkvalid: vector eh17 is not available or has zero length.
+ meas tran eh17 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=17 failed!
+
+
+Error: measure  ed18  when(WHEN) : out of interval
+Warning from checkvalid: vector ed18 is not available or has zero length.
+ meas tran ed18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.9 rise=18 failed!
+
+
+Error: measure  el18  when(WHEN) : out of interval
+Warning from checkvalid: vector el18 is not available or has zero length.
+ meas tran el18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=0.3 rise=18 failed!
+
+
+Error: measure  eh18  when(WHEN) : out of interval
+Warning from checkvalid: vector eh18 is not available or has zero length.
+ meas tran eh18 when v(k_reader2_unit_0_reader2_slot_0__66__clk)=1.5 rise=18 failed!
+
+
+Error: measure  txa  when(WHEN) : out of interval
+Warning from checkvalid: vector txa is not available or has zero length.
+ meas tran txa when v(xa)=0.9 rise=1 failed!
+
+
+Error: measure  txb  when(WHEN) : out of interval
+Warning from checkvalid: vector txb is not available or has zero length.
+ meas tran txb when v(xb)=0.9 rise=1 failed!
+
+qidle               =  8.571879e-10 at=  4.096000e-08
+qidle = 8.571879000000e-10
+xidle               =  1.800000e+00 at=  2.048000e-08
+xidle = 1.800000000000e+00
+xmin                =  1.799660e+00 at=  2.001148e-06
+xmin = 1.799660000000e+00
+ngspice-44.2 done
+salida 0

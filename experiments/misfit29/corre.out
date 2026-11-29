@@ -1,0 +1,134 @@
+inicio 2026-11-29 08:19:05 EST
+  empieza a/alto_ff-40_cal_1.0000e-05/ 08:19:05
+  empieza a/alto_ff-40_cal_1.0000e-08/ 08:19:05
+  empieza a/alto_ff-40_cal_3.1623e-07/ 08:19:05
+  empieza a/alto_ff-40_oos_1.0000e-06/ 08:19:05
+  acaba   a/alto_ff-40_cal_1.0000e-05/ 08:23:09 salida 0
+  empieza a/alto_ff-40_oos_3.1623e-06/ 08:23:09
+  acaba   a/alto_ff-40_cal_3.1623e-07/ 08:23:37 salida 0
+  empieza a/alto_ff-40_oos_3.1623e-08/ 08:23:37
+  acaba   a/alto_ff-40_oos_1.0000e-06/ 08:23:47 salida 0
+  empieza a/alto_ff85_cal_1.0000e-05/ 08:23:47
+  acaba   a/alto_ff-40_cal_1.0000e-08/ 08:24:31 salida 0
+  empieza a/alto_ff85_cal_1.0000e-08/ 08:24:31
+  acaba   a/alto_ff-40_oos_3.1623e-06/ 08:28:26 salida 0
+  empieza a/alto_ff85_cal_3.1623e-07/ 08:28:26
+  acaba   a/alto_ff85_cal_1.0000e-05/ 08:28:36 salida 0
+  empieza a/alto_ff85_oos_1.0000e-06/ 08:28:36
+  acaba   a/alto_ff-40_oos_3.1623e-08/ 08:30:12 salida 0
+  empieza a/alto_ff85_oos_3.1623e-06/ 08:30:12
+  acaba   a/alto_ff85_cal_1.0000e-08/ 08:31:14 salida 0
+  empieza a/alto_ff85_oos_3.1623e-08/ 08:31:14
+  acaba   a/alto_ff85_oos_1.0000e-06/ 08:33:08 salida 0
+  empieza a/alto_ss85_cal_1.0000e-05/ 08:33:08
+  acaba   a/alto_ff85_cal_3.1623e-07/ 08:33:11 salida 0
+  empieza a/alto_ss85_cal_1.0000e-08/ 08:33:11
+  acaba   a/alto_ff85_oos_3.1623e-06/ 08:34:02 salida 0
+  empieza a/alto_ss85_cal_3.1623e-07/ 08:34:02
+  acaba   a/alto_ff85_oos_3.1623e-08/ 08:36:15 salida 0
+  empieza a/alto_ss85_oos_1.0000e-06/ 08:36:15
+  acaba   a/alto_ss85_cal_1.0000e-05/ 08:36:26 salida 0
+  empieza a/alto_ss85_oos_3.1623e-06/ 08:36:26
+  acaba   a/alto_ss85_cal_3.1623e-07/ 08:38:34 salida 0
+  empieza a/alto_ss85_oos_3.1623e-08/ 08:38:34
+  acaba   a/alto_ss85_cal_1.0000e-08/ 08:38:57 salida 0
+  empieza a/alto_tt27_cal_1.0000e-05/ 08:38:57
+  acaba   a/alto_ss85_oos_3.1623e-06/ 08:40:16 salida 0
+  empieza a/alto_tt27_cal_1.0000e-08/ 08:40:16
+  acaba   a/alto_ss85_oos_1.0000e-06/ 08:40:33 salida 0
+  empieza a/alto_tt27_cal_3.1623e-07/ 08:40:33
+  acaba   a/alto_tt27_cal_1.0000e-05/ 08:42:17 salida 0
+  empieza a/alto_tt27_oos_1.0000e-06/ 08:42:17
+  acaba   a/alto_ss85_oos_3.1623e-08/ 08:43:59 salida 0
+  empieza a/alto_tt27_oos_3.1623e-06/ 08:43:59
+  acaba   a/alto_tt27_cal_3.1623e-07/ 08:45:36 salida 0
+  empieza a/alto_tt27_oos_3.1623e-08/ 08:45:36
+  acaba   a/alto_tt27_cal_1.0000e-08/ 08:46:01 salida 0
+  empieza a/bajo_ff-40_cal_1.0000e-06/ 08:46:01
+  acaba   a/alto_tt27_oos_1.0000e-06/ 08:46:41 salida 0
+  empieza a/bajo_ff-40_cal_1.0000e-08/ 08:46:42
+  acaba   a/alto_tt27_oos_3.1623e-06/ 08:48:06 salida 0
+  empieza a/bajo_ff-40_cal_1.0000e-10/ 08:48:06
+  acaba   a/alto_tt27_oos_3.1623e-08/ 08:51:07 salida 0
+  empieza a/bajo_ff-40_oos_1.0000e-07/ 08:51:07
+  acaba   a/bajo_ff-40_cal_1.0000e-06/ 08:51:18 salida 0
+  empieza a/bajo_ff-40_oos_3.1623e-09/ 08:51:18
+  acaba   a/bajo_ff-40_cal_1.0000e-08/ 08:52:54 salida 0
+  empieza a/bajo_ff-40_oos_3.1623e-10/ 08:52:54
+  acaba   a/bajo_ff-40_oos_1.0000e-07/ 08:56:55 salida 0
+  empieza a/bajo_ff85_cal_1.0000e-06/ 08:56:55
+  acaba   a/bajo_ff-40_oos_3.1623e-09/ 09:00:05 salida 0
+  empieza a/bajo_ff85_cal_1.0000e-08/ 09:00:05
+  acaba   a/bajo_ff85_cal_1.0000e-06/ 09:02:28 salida 0
+  empieza a/bajo_ff85_cal_1.0000e-10/ 09:02:28
+  acaba   a/bajo_ff85_cal_1.0000e-08/ 09:07:45 salida 0
+  empieza a/bajo_ff85_oos_1.0000e-07/ 09:07:45
+  acaba   a/bajo_ff85_oos_1.0000e-07/ 09:14:15 salida 0
+  empieza a/bajo_ff85_oos_3.1623e-09/ 09:14:15
+  acaba   a/bajo_ff-40_oos_3.1623e-10/ 09:21:28 salida 0
+  empieza a/bajo_ff85_oos_3.1623e-10/ 09:21:28
+  acaba   a/bajo_ff85_oos_3.1623e-09/ 09:22:13 salida 0
+  empieza a/bajo_ss85_cal_1.0000e-06/ 09:22:13
+  acaba   a/bajo_ss85_cal_1.0000e-06/ 09:26:37 salida 0
+  empieza a/bajo_ss85_cal_1.0000e-08/ 09:26:37
+  acaba   a/bajo_ss85_cal_1.0000e-08/ 09:32:23 salida 0
+  empieza a/bajo_ss85_cal_1.0000e-10/ 09:32:23
+  acaba   a/bajo_ff85_oos_3.1623e-10/ 09:54:17 salida 0
+  empieza a/bajo_ss85_oos_1.0000e-07/ 09:54:17
+  acaba   a/bajo_ss85_oos_1.0000e-07/ 10:05:41 salida 0
+  empieza a/bajo_ss85_oos_3.1623e-09/ 10:05:41
+  acaba   a/bajo_ss85_oos_3.1623e-09/ 10:13:02 salida 0
+  empieza a/bajo_ss85_oos_3.1623e-10/ 10:13:02
+  acaba   a/bajo_ff-40_cal_1.0000e-10/ 10:18:14 salida 0
+  empieza a/bajo_tt27_cal_1.0000e-06/ 10:18:14
+  acaba   a/bajo_ff85_cal_1.0000e-10/ 10:22:06 salida 0
+  empieza a/bajo_tt27_cal_1.0000e-08/ 10:22:06
+  acaba   a/bajo_tt27_cal_1.0000e-06/ 10:24:01 salida 0
+  empieza a/bajo_tt27_cal_1.0000e-10/ 10:24:01
+  acaba   a/bajo_tt27_cal_1.0000e-08/ 10:29:13 salida 0
+  empieza a/bajo_tt27_oos_1.0000e-07/ 10:29:13
+  acaba   a/bajo_tt27_oos_1.0000e-07/ 10:35:10 salida 0
+  empieza a/bajo_tt27_oos_3.1623e-09/ 10:35:10
+  acaba   a/bajo_ss85_oos_3.1623e-10/ 10:36:14 salida 0
+  empieza a/bajo_tt27_oos_3.1623e-10/ 10:36:14
+  acaba   a/bajo_tt27_oos_3.1623e-09/ 10:43:42 salida 0
+  empieza ais/bajo_ff-40_oos_3.1623e-09/ 10:43:42
+  acaba   a/bajo_ss85_cal_1.0000e-10/ 10:43:47 salida 0
+  empieza ais/bajo_ff85_oos_3.1623e-09/ 10:43:47
+  acaba   ais/bajo_ff85_oos_3.1623e-09/ 10:45:46 salida 0
+  empieza ais/bajo_ss85_oos_3.1623e-09/ 10:45:46
+  acaba   ais/bajo_ff-40_oos_3.1623e-09/ 10:45:57 salida 0
+  empieza ais/bajo_tt27_oos_3.1623e-09/ 10:45:57
+  acaba   ais/bajo_ss85_oos_3.1623e-09/ 10:47:50 salida 0
+  empieza fino/alto_ff-40_oos_1.0000e-06/ 10:47:50
+  acaba   ais/bajo_tt27_oos_3.1623e-09/ 10:48:13 salida 0
+  empieza fino/alto_ff85_oos_1.0000e-06/ 10:48:13
+  acaba   fino/alto_ff85_oos_1.0000e-06/ 10:53:39 salida 0
+  empieza fino/alto_ss85_oos_1.0000e-06/ 10:53:39
+  acaba   fino/alto_ff-40_oos_1.0000e-06/ 10:53:50 salida 0
+  empieza fino/alto_tt27_oos_1.0000e-06/ 10:53:50
+  acaba   a/bajo_tt27_oos_3.1623e-10/ 10:58:11 salida 0
+  empieza p6/alto_ff-40_oos_1.0000e-06/ 10:58:11
+  acaba   fino/alto_ss85_oos_1.0000e-06/ 10:58:52 salida 0
+  empieza p6/alto_ff85_oos_1.0000e-06/ 10:58:52
+  acaba   fino/alto_tt27_oos_1.0000e-06/ 10:59:23 salida 0
+  empieza p6/alto_ss85_oos_1.0000e-06/ 10:59:23
+  acaba   p6/alto_ff-40_oos_1.0000e-06/ 11:05:50 salida 0
+  empieza p6/alto_tt27_oos_1.0000e-06/ 11:05:50
+  acaba   p6/alto_ff85_oos_1.0000e-06/ 11:06:19 salida 0
+  empieza p6/bajo_ff-40_oos_3.1623e-10/ 11:06:19
+  acaba   p6/alto_ss85_oos_1.0000e-06/ 11:08:18 salida 0
+  empieza p6/bajo_ff85_oos_3.1623e-10/ 11:08:18
+  acaba   p6/alto_tt27_oos_1.0000e-06/ 11:20:13 salida 0
+  empieza p6/bajo_ss85_oos_3.1623e-10/ 11:20:13
+  acaba   a/bajo_tt27_cal_1.0000e-10/ 11:41:29 salida 0
+  empieza p6/bajo_tt27_oos_3.1623e-10/ 11:41:29
+  acaba   p6/bajo_ff85_oos_3.1623e-10/ 11:58:22 salida 0
+  empieza tw/alto_ss85_oos_1.0000e-06/ 11:58:22
+  acaba   p6/bajo_ss85_oos_3.1623e-10/ 11:59:57 salida 0
+  empieza tw/alto_tt27_oos_1.0000e-06/ 11:59:57
+  acaba   p6/bajo_ff-40_oos_3.1623e-10/ 12:00:20 salida 0
+  acaba   tw/alto_ss85_oos_1.0000e-06/ 12:03:56 salida 0
+  acaba   tw/alto_tt27_oos_1.0000e-06/ 12:04:56 salida 0
+  acaba   p6/bajo_tt27_oos_3.1623e-10/ 12:05:26 salida 0
+fin 2026-11-29 12:05:26 EST
