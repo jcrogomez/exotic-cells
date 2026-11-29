@@ -1,0 +1,23 @@
+inicio 2026-11-29 08:10:52 EST
+
+Parse error: bad token
+    <stdin>:1
+
+ok: DRC-GDS reader2_macro violations=0 | Final result: Circuits match uniquely. | pins:  | property errors: 0
+
+Parse error: bad token
+    <stdin>:1
+
+
+Parse error: bad token
+    <stdin>:1
+
+
+Parse error: bad token
+    <stdin>:1
+
+noX: DRC-GDS reader2_macro violations=0 | Final result: Netlists do not match. | pins:  | property errors: 0
+noGND: DRC-GDS reader2_macro violations=0 | Final result: Circuits match uniquely. | pins:  | property errors: 0
+selcruz: DRC-GDS reader2_macro violations=0 | Final result: Top level cell failed pin matching. | pins:  | property errors: 0
+extraccion plana: 1281 dispositivos, 3889 condensadores
+fin 2026-11-29 08:11:35 EST

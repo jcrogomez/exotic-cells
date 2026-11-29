@@ -1,0 +1,3 @@
+noX: DRC-GDS reader2_macro violations=0 | Final result: Netlists do not match. | pins:  | property errors: 0
+noGND: DRC-GDS reader2_macro violations=0 | Final result: Circuits match uniquely. | pins:  | property errors: 0
+selcruz: DRC-GDS reader2_macro violations=0 | Final result: Top level cell failed pin matching. | pins:  | property errors: 0
