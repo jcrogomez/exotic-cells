@@ -1,0 +1,3 @@
+masa, corte none: Final result: Circuits match uniquely.
+masa, corte matriz: Final result: Netlists do not match.
+masa, corte fe: Final result: Netlists do not match.
