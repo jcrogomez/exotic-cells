@@ -43,7 +43,7 @@ Pasada **válida**.
 - `reader2_macro` (46,92 × 64,24 µm) en (108,39; 59,60), con sus tiras de alimentación bajo las del núcleo, seis
   líneas rectas desde el núcleo y siete líneas de asiento que bajan junto al macro y entran por debajo.
 
-Por debajo de y = 52 µm la tesela está vacía.
+Por debajo de y = 52 µm la tesela está vacía, salvo las dos tiras de alimentación que bajan hasta el borde.
 
 ## Lectura
 
