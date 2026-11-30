@@ -1,0 +1,7 @@
+inicio 2026-11-29 20:38:23 EST
+ok: r2cal | DRC r2cal violations=0 | KLayout mr 0 full 0 | LVS(r2cal_ref.spice): Final result:  Circuits match uniquely.  property errors: 0 | BBOX -36 -640 1808 524
+fases cruzadas: r2cal | DRC r2cal violations=0 | KLayout mr 0 full 0 | LVS(ref_fases.spice): Final result:  Top level cell failed pin matching.  property errors: 0 | BBOX -36 -640 1808 524
+pozo a masa: r2cal | DRC r2cal violations=0 | KLayout mr 0 full 0 | LVS(ref_pozo.spice): Final result:  Top level cell failed pin matching.  property errors: 0 | BBOX -36 -640 1808 524
+ok (final): r2cal | DRC r2cal violations=0 | KLayout mr 0 full 0 | LVS(r2cal_ref.spice): Final result:  Circuits match uniquely.  property errors: 0 | BBOX -36 -640 1808 524
+capacidad de cableado isla-masa (fF): a_798_n392# GND 2.05443f;a_90_n392# GND 0.16309f;
+fin 2026-11-29 20:38:42 EST

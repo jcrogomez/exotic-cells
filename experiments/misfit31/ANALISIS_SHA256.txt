@@ -7,3 +7,9 @@ ec0ddd5e8e5d8831ce2deaf245081fca27d9a7fc9a0aa787db07be59ac6457a4  analiza31.py
 6a1e46240745ba1cf943fc9a6ead6511e0ce56d6465a5884732d5adfb2057814  analiza29_fit.py
 b9a78338f0250ae1a516c3d9c7ecd0704f25d26bd551afc8982756e61c6154f5  corre.sh
 # sellado 2026-11-29 20:37:54 EST, antes de ejecutar corre_fisico.sh
+# --- paso 2 (electrico) ---
+c454356f661edef81a8b908dd107c7257273eaa5b003c4c81e27def42d297fa1  r2cal/r2cal.pex.spice
+5856f97b928e678d429995332a7825daf73cb891f0c1b4bb7c169a384f30765a  ../misfit29/ext/r2mflat.pex.spice
+88f881e1177c9f3e03273bcfe7001fd02f727fbc5542714db5c990022fec4b74  ../misfit29/gen29.py
+f78ba8943014cfdbd23114e54c34a0ae17809d7b334872d6913f464866e31d94  ../misfit30/gen30.py
+# sellado 2026-11-29 20:38:50 EST, con la pasada fisica hecha y antes de lanzar la tanda. Humo declarado en el prerregistro.

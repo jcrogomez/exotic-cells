@@ -1,0 +1,9 @@
+* Reference for LVS, generated from table 'r2cal'. Do not edit by hand.
+.subckt r2cal X VDD GND P1_0 P1B_0 P2_0 P1_1 P1B_1 P2_1
+XN0 X P1_0 cz0 GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XP0 X P1B_0 cz0 GND sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XR0 cz0 P2_0 GND GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XN1 X P1_1 cz1 GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+XP1 X P1B_1 cz1 VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+XR1 cz1 P2_1 GND GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+.ends
