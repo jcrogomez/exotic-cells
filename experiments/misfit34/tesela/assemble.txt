@@ -1,0 +1,1 @@
+ok: core at (0, 127.84); slot wrapper at (20.0, 112.965); reader2_macro at (108.39, 59.60); reader 2 straps x 134.89 / 138.19 down to y 119.86; seat lines y 58.10..52.58

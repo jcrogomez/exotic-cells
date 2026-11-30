@@ -1,0 +1,29 @@
+inicio 2026-11-30 12:40:01 EST
+empieza 2026-11-30 12:40:01 EST
+acaba 2026-11-30 12:51:15 EST rc=0
+noEN: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+noGND1: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 92; nets they fall on: ['xc19_slot_w_0.GND']
+noGND2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 988; nets they fall on: ['reader2_macro_0.VGND']
+noVDD2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+ok: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+selabierto: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+selcruz: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+precheck: pasa; pasan 15; fallan 0
+bloque: {'magic__drc_error__count': 0, 'design__lvs_error__count': 0, 'timing__setup_vio__count': 0, 'timing__hold_vio__count': 0, 'timing__setup__ws': 4.479423181390796, 'timing__hold__ws': 0.12701035027648439}
+ok: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+noGND2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 988; nets they fall on: ['reader2_macro_0.VGND']
+noVDD2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+selcruz: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+noGND1: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 92; nets they fall on: ['xc19_slot_w_0.GND']
+noEN: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+selabierto: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+precheck: pasa; pasan 15; fallan 0
+U1 (el nucleo recolocado cierra limpio): cumplida
+U2 (tesela sana: 0 violaciones, LVS coincide, sin errores de propiedad, 0 terminales que lleguen a masa solo por el sustrato): cumplida
+U3 (noVDD2, selcruz y noEN: el LVS no coincide): cumplida
+U4 (noGND2 y noGND1: el LVS coincide y la comprobacion de masa los marca): cumplida
+U5 (a ciegas: selabierto, el LVS no coincide): cumplida
+U6 (precheck de Tiny Tapeout: 15 de 15): cumplida
+SE ADOPTA: la tesela de ensayo y la comprobacion de masa por dos extracciones
+pasada valida
+fin 2026-11-30 12:59:06 EST

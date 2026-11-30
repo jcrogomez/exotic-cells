@@ -1,0 +1,1 @@
+precheck: pasa; pasan 15; fallan 0
