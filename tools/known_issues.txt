@@ -243,3 +243,12 @@ experiments/misfit29/tw/alto_tt27_oos_1.0000e-06/lec.log | MISFIT-29, high range
 experiments/misfit29/diag/ais_ff85_isla/lec.log | MISFIT-29 exploratory rerun of the unselected-seat deck at ff 85: no edge is expected, so the edge measurements fail by design (the first rerun also asks for a node it did not save)
 experiments/misfit29/diag/ais_ff85_isla2/lec.log | MISFIT-29 exploratory rerun of the unselected-seat deck at ff 85: no edge is expected, so the edge measurements fail by design (the first rerun also asks for a node it did not save)
 experiments/misfit29/diag/ais_ff85_sin_fuente/lec.log | MISFIT-29 exploratory rerun of the unselected-seat deck at ff 85: no edge is expected, so the edge measurements fail by design (the first rerun also asks for a node it did not save)
+experiments/misfit30/h/alto_ff-40_k0/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_ff-40_k1/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_ff85_k0/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_ff85_k1/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_ss85_k0/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_ss85_k1/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_tt27_k0/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/h/alto_tt27_k1/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
+experiments/misfit30/mut/bajo_tt27_k4/lec.log | MISFIT-30 mutant: the reset switch never closes, so the calibrator moves no charge and no edge is measured, as predicted

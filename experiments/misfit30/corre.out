@@ -1,0 +1,92 @@
+inicio 2026-11-29 12:44:52 EST
+  empieza f/bajo_ff-40_k0/ 12:44:52
+  empieza f/bajo_ff-40_k10/ 12:44:52
+  empieza f/bajo_ff-40_k2/ 12:44:52
+  empieza f/bajo_ff-40_k4/ 12:44:52
+  acaba   f/bajo_ff-40_k2/ 13:12:39 salida 0
+  empieza f/bajo_ff-40_k6/ 13:12:39
+  acaba   f/bajo_ff-40_k0/ 13:14:22 salida 0
+  empieza f/bajo_ff-40_k8/ 13:14:22
+  acaba   f/bajo_ff-40_k4/ 13:14:40 salida 0
+  empieza f/bajo_ff85_k0/ 13:14:40
+  acaba   f/bajo_ff85_k0/ 13:53:57 salida 0
+  empieza f/bajo_ff85_k10/ 13:53:57
+  acaba   f/bajo_ff-40_k6/ 13:56:39 salida 0
+  empieza f/bajo_ff85_k2/ 13:56:39
+  acaba   f/bajo_ff-40_k8/ 14:17:02 salida 0
+  empieza f/bajo_ff85_k4/ 14:17:02
+  acaba   f/bajo_ff-40_k10/ 14:21:31 salida 0
+  empieza f/bajo_ff85_k6/ 14:21:31
+  acaba   f/bajo_ff85_k2/ 14:49:19 salida 0
+  empieza f/bajo_ff85_k8/ 14:49:19
+  acaba   f/bajo_ff85_k4/ 15:01:55 salida 0
+  empieza f/bajo_ss85_k0/ 15:01:55
+  acaba   f/bajo_ff85_k6/ 15:02:54 salida 0
+  empieza f/bajo_ss85_k10/ 15:02:54
+  acaba   f/bajo_ff85_k8/ 15:21:48 salida 0
+  empieza f/bajo_ss85_k2/ 15:21:49
+  acaba   f/bajo_ss85_k0/ 15:22:50 salida 0
+  empieza f/bajo_ss85_k4/ 15:22:50
+  acaba   f/bajo_ff85_k10/ 15:24:57 salida 0
+  empieza f/bajo_ss85_k6/ 15:24:57
+  acaba   f/bajo_ss85_k2/ 15:46:17 salida 0
+  empieza f/bajo_ss85_k8/ 15:46:17
+  acaba   f/bajo_ss85_k4/ 15:47:24 salida 0
+  empieza f/bajo_tt27_k0/ 15:47:24
+  acaba   f/bajo_ss85_k6/ 15:48:50 salida 0
+  empieza f/bajo_tt27_k10/ 15:48:50
+  acaba   f/bajo_ss85_k10/ 15:58:42 salida 0
+  empieza f/bajo_tt27_k2/ 15:58:42
+  acaba   f/bajo_tt27_k0/ 16:11:01 salida 0
+  empieza f/bajo_tt27_k4/ 16:11:01
+  acaba   f/bajo_ss85_k8/ 16:18:17 salida 0
+  empieza f/bajo_tt27_k6/ 16:18:17
+  acaba   f/bajo_tt27_k2/ 16:21:40 salida 0
+  empieza f/bajo_tt27_k8/ 16:21:40
+  acaba   f/bajo_tt27_k4/ 16:35:34 salida 0
+  empieza fino/bajo_ff-40_k4/ 16:35:34
+  acaba   f/bajo_tt27_k6/ 16:42:59 salida 0
+  empieza fino/bajo_ff85_k4/ 16:42:59
+  acaba   f/bajo_tt27_k10/ 16:46:02 salida 0
+  empieza fino/bajo_ss85_k4/ 16:46:02
+  acaba   f/bajo_tt27_k8/ 16:51:17 salida 0
+  empieza fino/bajo_tt27_k4/ 16:51:17
+  acaba   fino/bajo_ff-40_k4/ 17:04:04 salida 0
+  empieza h/alto_ff-40_k0/ 17:04:04
+  acaba   fino/bajo_ff85_k4/ 17:08:54 salida 0
+  empieza h/alto_ff-40_k1/ 17:08:54
+  acaba   fino/bajo_ss85_k4/ 17:11:32 salida 0
+  empieza h/alto_ff85_k0/ 17:11:32
+  acaba   fino/bajo_tt27_k4/ 17:16:58 salida 0
+  empieza h/alto_ff85_k1/ 17:16:58
+  acaba   h/alto_ff85_k0/ 17:48:26 salida 0
+  empieza h/alto_ss85_k0/ 17:48:26
+  acaba   h/alto_ff85_k1/ 17:51:29 salida 0
+  empieza h/alto_ss85_k1/ 17:51:29
+  acaba   h/alto_ff-40_k0/ 17:55:42 salida 0
+  empieza h/alto_tt27_k0/ 17:55:42
+  acaba   h/alto_ff-40_k1/ 17:59:04 salida 0
+  empieza h/alto_tt27_k1/ 17:59:04
+  acaba   h/alto_ss85_k0/ 18:29:13 salida 0
+  empieza idle/bajo_ff-40_k0/ 18:29:13
+  acaba   h/alto_ss85_k1/ 18:34:36 salida 0
+  empieza idle/bajo_ff85_k0/ 18:34:36
+  acaba   h/alto_tt27_k0/ 18:35:37 salida 0
+  empieza idle/bajo_ss85_k0/ 18:35:37
+  acaba   idle/bajo_ff-40_k0/ 18:37:10 salida 0
+  empieza idle/bajo_tt27_k0/ 18:37:10
+  acaba   h/alto_tt27_k1/ 18:38:47 salida 0
+  empieza mut/bajo_tt27_k4/ 18:38:47
+  acaba   idle/bajo_ss85_k0/ 18:42:12 salida 0
+  empieza nd/bajo_tt27_k0/ 18:42:12
+  acaba   idle/bajo_ff85_k0/ 18:42:18 salida 0
+  empieza nd/bajo_tt27_k4/ 18:42:18
+  acaba   idle/bajo_tt27_k0/ 18:44:08 salida 0
+  empieza wit/bajo_ss85_k4/ 18:44:08
+  acaba   nd/bajo_tt27_k0/ 19:00:47 salida 0
+  empieza wit/bajo_tt27_k4/ 19:00:47
+  acaba   nd/bajo_tt27_k4/ 19:01:55 salida 0
+  acaba   mut/bajo_tt27_k4/ 19:02:54 salida 0
+  acaba   wit/bajo_ss85_k4/ 19:05:38 salida 0
+  acaba   wit/bajo_tt27_k4/ 19:11:07 salida 0
+fin 2026-11-29 19:11:07 EST

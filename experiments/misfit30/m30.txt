@@ -1,0 +1,91 @@
+
+## rango bajo · tt 27 · calibrador a f = 50 MHz / 2^k
+  ajuste propio (k = (10, 6, 2)): paquetes por ciclo n0 = 27.807, fL = -188.7 Hz, td = -0.46 ns
+  k = 10, f = 4.8828e+04 Hz: T = 5.672960e-04 s, T*f = 27.700, intervalos 0.9747..1.0108, q = 3.018 fC
+  k =  8, f = 1.9531e+05 Hz: T = 1.420800e-04 s, T*f = 27.750, intervalos 0.9730..1.0090, q = 3.015 fC; lectura propia +0.11 %
+  k =  6, f = 7.8125e+05 Hz: T = 3.558399e-05 s, T*f = 27.800, intervalos 0.9891..1.0072, q = 3.010 fC
+  k =  4, f = 3.1250e+06 Hz: T = 8.895987e-06 s, T*f = 27.800, intervalos 0.9887..1.0071, q = 3.011 fC; lectura propia +0.01 %
+  k =  2, f = 1.2500e+07 Hz: T = 2.224074e-06 s, T*f = 27.801, intervalos 0.9895..1.0080, q = 3.011 fC
+  k =  0, f = 5.0000e+07 Hz: T = 5.599541e-07 s, T*f = 27.998, intervalos 0.9918..1.0082, q = 2.992 fC; lectura propia -0.76 %
+  q media = 3.010 fC; desvios por k: +0.27, +0.18, +0.03, +0.04, +0.05, -0.57 %
+
+## rango bajo · ff -40 · calibrador a f = 50 MHz / 2^k
+  ajuste propio (k = (10, 6, 2)): paquetes por ciclo n0 = 32.000, fL = +0.0 Hz, td = 0.12 ns
+  k = 10, f = 4.8828e+04 Hz: T = 6.553598e-04 s, T*f = 32.000, intervalos 1.0000..1.0000, q = 2.787 fC
+  k =  8, f = 1.9531e+05 Hz: T = 1.638401e-04 s, T*f = 32.000, intervalos 1.0000..1.0000, q = 2.787 fC; lectura propia -0.00 %
+  k =  6, f = 7.8125e+05 Hz: T = 4.096009e-05 s, T*f = 32.000, intervalos 1.0000..1.0000, q = 2.787 fC
+  k =  4, f = 3.1250e+06 Hz: T = 1.024012e-05 s, T*f = 32.000, intervalos 1.0000..1.0000, q = 2.787 fC; lectura propia -0.00 %
+  k =  2, f = 1.2500e+07 Hz: T = 2.560119e-06 s, T*f = 32.001, intervalos 0.9998..1.0003, q = 2.787 fC
+  k =  0, f = 5.0000e+07 Hz: T = 6.401134e-07 s, T*f = 32.006, intervalos 0.9986..1.0018, q = 2.786 fC; lectura propia +0.00 %
+  q media = 2.787 fC; desvios por k: +0.00, +0.01, +0.01, +0.01, -0.00, -0.02 %
+
+## rango bajo · ss 85 · calibrador a f = 50 MHz / 2^k
+  ajuste propio (k = (10, 6, 2)): paquetes por ciclo n0 = 28.048, fL = -1616.7 Hz, td = 12.44 ns
+  k = 10, f = 4.8828e+04 Hz: T = 5.560327e-04 s, T*f = 27.150, intervalos 0.9885..1.0182, q = 3.406 fC
+  k =  8, f = 1.9531e+05 Hz: T = 1.433599e-04 s, T*f = 28.000, intervalos 1.0000..1.0000, q = 3.391 fC; lectura propia -0.65 %
+  k =  6, f = 7.8125e+05 Hz: T = 3.584019e-05 s, T*f = 28.000, intervalos 0.9999..1.0000, q = 3.415 fC
+  k =  4, f = 3.1250e+06 Hz: T = 8.992191e-06 s, T*f = 28.101, intervalos 0.9963..1.0137, q = 3.408 fC; lectura propia -0.10 %
+  k =  2, f = 1.2500e+07 Hz: T = 2.256021e-06 s, T*f = 28.200, intervalos 0.9939..1.0108, q = 3.400 fC
+  k =  0, f = 5.0000e+07 Hz: T = 5.691052e-07 s, T*f = 28.455, intervalos 0.9897..1.0118, q = 3.376 fC; lectura propia +0.77 %
+  q media = 3.399 fC; desvios por k: +0.20, -0.24, +0.44, +0.27, +0.01, -0.68 %
+
+## rango bajo · ff 85 · calibrador a f = 50 MHz / 2^k
+  ajuste propio (k = (10, 6, 2)): paquetes por ciclo n0 = 27.967, fL = -1936.7 Hz, td = 3.00 ns
+  k = 10, f = 4.8828e+04 Hz: T = 5.509120e-04 s, T*f = 26.900, intervalos 0.9851..1.0037, q = 3.077 fC
+  k =  8, f = 1.9531e+05 Hz: T = 1.413120e-04 s, T*f = 27.600, intervalos 0.9783..1.0145, q = 2.966 fC; lectura propia +0.34 %
+  k =  6, f = 7.8125e+05 Hz: T = 3.571199e-05 s, T*f = 27.900, intervalos 0.9857..1.0036, q = 2.926 fC
+  k =  4, f = 3.1250e+06 Hz: T = 8.943900e-06 s, T*f = 27.950, intervalos 0.9839..1.0018, q = 2.919 fC; lectura propia +0.03 %
+  k =  2, f = 1.2500e+07 Hz: T = 2.239995e-06 s, T*f = 28.000, intervalos 0.9825..1.0171, q = 2.913 fC
+  k =  0, f = 5.0000e+07 Hz: T = 5.600019e-07 s, T*f = 28.000, intervalos 0.9998..1.0002, q = 2.915 fC; lectura propia +0.41 %
+  q media = 2.953 fC; desvios por k: +4.21, +0.46, -0.90, -1.15, -1.33, -1.29 %
+
+## calibrador presente y parado: 3,16 nA por el puesto 0, frente a MISFIT-29
+  tt 27: +0.038 %, sano True -> bien
+  ff -40: +0.063 %, sano True -> bien
+  ss 85: +0.100 %, sano True -> bien
+  ff 85: -0.437 %, sano True -> bien
+
+## testigo: condensador de 2,2 fF en vez de 2,0 fF, k = 4
+  tt 27: q +6.92 % -> bien
+  ss 85: q +6.04 % -> bien
+
+## mutante: el interruptor de vaciado no cierra nunca (p2 = 0), tt 27, k = 4
+  flancos a 0,9 V: 0, salida 0 -> bien
+
+## sin tiempo muerto entre fases, tt 27
+  k = 4: q +2.96 % -> bien
+  k = 0: q +3.73 % -> bien
+
+## convergencia en el paso: k = 4 con paso tres veces menor
+  tt 27: diez intervalos difieren +0.000 ciclos de reloj, sano True -> bien
+  ff -40: diez intervalos difieren +0.001 ciclos de reloj, sano True -> bien
+  ss 85: diez intervalos difieren +0.024 ciclos de reloj, sano True -> bien
+  ff 85: diez intervalos difieren -0.005 ciclos de reloj, sano True -> bien
+
+## rango alto, k = 1 y 0
+  tt 27 k = 1: T*f = 52.000, intervalos 1.0000..1.0000, q = 3.671 fC -> bien
+  tt 27 k = 0: T*f = 51.999, intervalos 1.0000..1.0000, q = 3.682 fC -> bien
+  tt 27: q alto / q bajo = 1.222
+  ff -40 k = 1: T*f = 59.000, intervalos 0.9999..1.0001, q = 3.452 fC -> bien
+  ff -40 k = 0: T*f = 58.999, intervalos 0.9999..1.0000, q = 3.459 fC -> bien
+  ff -40: q alto / q bajo = 1.240
+  ss 85 k = 1: T*f = 45.041, intervalos 0.9950..1.0152, q = 3.981 fC -> bien
+  ss 85 k = 0: T*f = 45.999, intervalos 0.9999..1.0001, q = 3.918 fC -> bien
+  ss 85: q alto / q bajo = 1.162
+  ff 85 k = 1: T*f = 54.000, intervalos 1.0000..1.0000, q = 3.639 fC -> bien
+  ff 85 k = 0: T*f = 54.000, intervalos 1.0000..1.0000, q = 3.646 fC -> bien
+  ff 85: q alto / q bajo = 1.234
+
+## Veredictos
+F1 (24 decks sanos, regulares y con la cuenta bien; 12 lecturas propias dentro de +-3 %): cumplida (comprobaciones {'sano': 24, 'regular': 24, 'contador': 24, 'lectura': 12}); fallan: []
+F2 (q igual en las seis frecuencias dentro de +-5 %, por esquina): cumplida: tt 27 0.57 %, ff -40 0.02 %, ss 85 0.68 %, ff 85 4.21 %
+F3 (q de cada esquina dentro de +-10 % de la de tt 27): FALSA: +0.00 %, -7.40 %, +12.95 %, -1.89 %
+F4 (q a tt 27 entre 2,0 y 4,5 fC): cumplida: 3.010 fC
+F5 (calibrador parado: periodo dentro de +-0,5 % del de MISFIT-29): cumplida (4 de 4)
+F6 (testigo +10 % de condensador: q +4..+10 %): cumplida (2 de 2)
+F7 (mutante sin vaciado: menos de 18 flancos): cumplida
+F8 (sin tiempo muerto: q cambia menos de +-5 %): cumplida (2 de 2)
+F9 (paso tres veces menor: diez intervalos a menos de un ciclo de reloj): cumplida (4 de 4)
+H1 (rango alto: 8 decks sanos y regulares): cumplida (8 de 8)
+H2 (q alto / q bajo entre 1,1 y 1,8): cumplida
+tanda valida
