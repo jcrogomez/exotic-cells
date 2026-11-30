@@ -1,0 +1,2 @@
+68aaedbcb97f5e84349d186ff10a5f464be79f34772771b83dcfae4a92cf0f19  cells/preregistros/MISFIT-35_2026-11-30_puertas_y_klayout.md
+# sellado 2026-11-30 13:20:26 EST, antes de la primera corrida (sin pasada de desarrollo)

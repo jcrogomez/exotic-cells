@@ -1,0 +1,13 @@
+80f6cf2a8f29757f0caed9602151d4200405e12168e85273d0f2c24b8854297c  corre.sh
+6bf59b501a371289852790acf38d52ef9c45a4d80f01f3122ca912ce3fffd3a4  analiza35.py
+4411164a3b5be457873d4069ce24be5c6ccbddd9bfdd193978b08f40e3dc5f71  bloque/misfit33_core.nl.v
+132a24d0a3639ebe35d98eaa72f5fc128f6eca294e66d4f3ab05cde19c9dada4  ../../instrument/misfit35/run_gl.sh
+b7906d5fbd9f443e9c01771be344f1d25d350a83d24ad998731b3218c942860f  ../../instrument/misfit35/klayout.sh
+d61075c8d952bd7dde73536b03eca1cfdfc97daf9b77d8be5c9b9d9985fc3b7e  ../../instrument/misfit35/tb_gl.v
+77aa18a2d487bebfab119b1357b8c43e429352a79185483a09a997ac2d85d590  ../../instrument/misfit35/test_gl.py
+4fc5cd343d638060cff957e6561717fb03bf9335887d268e66a2f991af7fea61  ../../instrument/misfit33/test/test_reader2.py
+765aa9837eadbfedfc8d8073bb80964aa288911fc2c80c3675d173569f4a7aeb  ../../instrument/misfit33/test/test_misfit.py
+b24f0da1af5ebbfed7cdca0a93b530767967a3c3a8cab1916803593a020dcf80  ../misfit29/macro_p1/reader2_unit.gds
+158886698abc7e03465d88bee3d4916b85140c5f67e25aa2cd950316b3a3dee7  ../misfit29/macro_p1/reader2_macro.gds
+8b2685847dda5ccd8527865f8b79b38bf581b74748b8db8f90f15b1435cda1c3  ../misfit34/tesela/tt_um_misfit34.gds
+# sellado 2026-11-30 13:20:26 EST, antes de la primera corrida
