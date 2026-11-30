@@ -135,6 +135,10 @@ This page is the single to-do list. What goes on the first tile and its tests, i
 - 2026-11-30 · MISFIT-35: the placed core's gate netlist passes the reader 2 and seat tests; reader 2's unit, its macro
   and the tile give 0 in both KLayout decks; four of four blind predictions held, one script fault amended
   ([report](../experiments/misfit35/RESULTADOS.md)).
+- 2026-11-30 · MISFIT-36: the calibrator inside the tile: joined to reader 2's macro, clocked by the core (register,
+  divider, two phase generators; 40 rows); 17 674 devices, clean in Magic and KLayout, LVS match, precheck 15 of 15,
+  twelve blind mutants caught; nine of nine predictions held; nothing electrical simulated
+  ([report](../experiments/misfit36/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).

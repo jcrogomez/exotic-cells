@@ -59,10 +59,12 @@ The difference removes the first interval, which is several periods long because
   The absolute scale (charge per packet) moves −7..+13 % between corners and cannot be checked on the chip. Nothing
   calibrates the high range above about 200 nA yet.
   Drawn as `r2cal` ([MISFIT-31](../../experiments/misfit31/RESULTADOS.md), `generator/tables/r2cal.json`): rule-clean,
-  LVS match; extracted, the seat with a plate gives 3.2–3.8 fC per packet. Phases are still ideal sources and the cell
-  is not yet joined to the macro.
+  LVS match; extracted, the seat with a plate gives 3.2–3.8 fC per packet. In that simulation the phases are ideal sources and the cell hangs
+  from the macro by node name.
   Phase generator specified in schematic ([MISFIT-32](../../experiments/misfit32/RESULTADOS.md)): cross-coupled NORs with
   delay cells; the packet is insensitive to dead time and moves about 1.3 % per 100 ps of skew between `P1` and `P1B`.
+  Joined to the macro and clocked by the core ([MISFIT-36](../../experiments/misfit36/RESULTADOS.md)): `reader2c_macro`
+  (`macro/gen_macro_cal.py`, `lvs_cal.sh`) and `instrument/misfit36/`; checked physically and functionally, not electrically.
 - **Not done:** noise; start-up without initial conditions; supply other than 1.8 V on the extracted unit; `xb` at 4096
   and `src` = 3; 64 seats in layout; wire resistance. Whether the tap values give enough counts over the whole current range at
   the chip's clock is not computed here.
