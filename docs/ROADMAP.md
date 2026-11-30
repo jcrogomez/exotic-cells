@@ -126,6 +126,9 @@ This page is the single to-do list. What goes on the first tile and its tests, i
 - 2026-11-30 · MISFIT-32: a clock-phase generator from library cells (schematic) drives the extracted calibrator in
   four corners; dead time is harmless, but 100 ps of skew between the pass gate's two phases moves the charge per packet
   1.3 %; one of six predictions false ([report](../experiments/misfit32/RESULTADOS.md)).
+- 2026-11-30 · MISFIT-33: the core with two readers: reader 2 on slot 1 and a seat register, all old tests passing from
+  the same file; the block needs 36 rows instead of 32 (161 × 97.92 µm), closes clean; two of five predictions false
+  ([report](../experiments/misfit33/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).
