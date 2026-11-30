@@ -119,6 +119,10 @@ This page is the single to-do list. What goes on the first tile and its tests, i
   macro) gives known current ratios from 150 pA to 150 nA, read within 0.8 % in four corners; adopted for the low range.
   One prediction false: the charge per packet moves −7..+13 % between corners, so the absolute scale is loose
   ([report](../experiments/misfit30/RESULTADOS.md)).
+- 2026-11-30 · MISFIT-31: the calibrator drawn by the generator (`r2cal`, two seats, rule-clean, LVS match) and
+  extracted: the seat with a plate behaves like the schematic one (charge ×1.10–1.15, same linearity) and is adopted;
+  the plain seat drifts 4.45 % in the hot fast corner and stays experimental; three of nine predictions false
+  ([report](../experiments/misfit31/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).

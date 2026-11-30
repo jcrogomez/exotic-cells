@@ -93,3 +93,9 @@ conocida); no está diseñada.
 ## Qué no decide
 
 El dibujo del calibrador y su condensador; el generador de fases; el desajuste; el ruido; si el chip tendrá 50 MHz.
+
+## Corrección posterior (2026-11-30, tras [MISFIT-31](../misfit31/RESULTADOS.md))
+
+La conjetura de que el calibrador parado fuga unos 14 pA a ff 85 no se sostiene tal como está escrita arriba: con dos
+puestos de calibración dibujados y parados el periodo se acorta −0,50 %, casi lo mismo que con uno (−0,44 %), no el
+doble. El desvío existe; su causa queda sin asignar.
