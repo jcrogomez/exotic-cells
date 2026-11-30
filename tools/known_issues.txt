@@ -252,3 +252,5 @@ experiments/misfit30/h/alto_ss85_k1/lec.log | MISFIT-30, high range: xa and xb r
 experiments/misfit30/h/alto_tt27_k0/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
 experiments/misfit30/h/alto_tt27_k1/lec.log | MISFIT-30, high range: xa and xb rise after 256 and 4096 edges and the deck stops at 18, so their two measurements fail by design
 experiments/misfit30/mut/bajo_tt27_k4/lec.log | MISFIT-30 mutant: the reset switch never closes, so the calibrator moves no charge and no edge is measured, as predicted
+experiments/misfit33/harden_r32.log | MISFIT-33, 32 rows: the detailed placer fails (DPL-0036), which is the pre-registered outcome of prediction N3 being false; kept as it came out
+experiments/misfit33/harden_r36.log | MISFIT-33, 36 rows: closes clean (m33.txt); the flagged lines are flow warnings and informational checker lines

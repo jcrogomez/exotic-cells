@@ -1,0 +1,9 @@
+  cd /work/misfit33/test; MK=$(cocotb-config --makefiles)/Makefile.sim; S="SIM=icarus TOPLEVEL_LANG=verilog COCOTB_HDL_TIMEUNIT=1ns COCOTB_HDL_TIMEPRECISION=1ps"
+  rm -rf sim_build results.xml; make -f $MK $S TOPLEVEL=tt_um_misfit MODULE=test_misfit,test_seat VERILOG_SOURCES="/work/models/misfit_cell_slot.v /work/misfit33/misfit_core.v /work/misfit33/test/tt_um_misfit.v" > a.txt 2>&1 || true
+  B="/work/misfit33/misfit_core.v /work/misfit33/e7_decoder.v /work/misfit33/misfit33_core.v /work/reader2/reader2_slot.v /work/reader2/reader2_loop_model.v /work/misfit33/test/tb_misfit33.v"
+  rm -rf sim_build results.xml; make -f $MK $S TOPLEVEL=tb_misfit33 MODULE=test_reader2 VERILOG_SOURCES="$B" > b.txt 2>&1 || true
+  rm -rf sim_build results.xml; make -f $MK $S TOPLEVEL=tb_misfit33 MODULE=test_reader2 VERILOG_SOURCES="$B" COMPILE_ARGS=-DMUT33 > m.txt 2>&1 || true
+  rm -rf sim_build results.xml __pycache__'
+a: TESTS=16 PASS=16 FAIL=0 SKIP=0
+b: TESTS=3 PASS=3 FAIL=0 SKIP=0
+m: TESTS=3 PASS=2 FAIL=1 SKIP=0

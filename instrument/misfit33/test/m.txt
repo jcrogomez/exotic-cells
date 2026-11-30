@@ -10,7 +10,7 @@ MODULE=test_reader2 TESTCASE= TOPLEVEL=tb_misfit33 TOPLEVEL_LANG=verilog \
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
      0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (devel)
      0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /usr/local/lib/python3.12/dist-packages/cocotb
-     0.00ns INFO     cocotb                             Seeding Python random module with 1796053640
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796053809
      0.00ns INFO     cocotb.regression                  Found test test_reader2.r01_three_ranges_give_the_period
      0.00ns INFO     cocotb.regression                  Found test test_reader2.r02_seat_lines
      0.00ns INFO     cocotb.regression                  Found test test_reader2.r03_the_other_reader_stays_idle
@@ -23,17 +23,17 @@ MODULE=test_reader2 TESTCASE= TOPLEVEL=tb_misfit33 TOPLEVEL_LANG=verilog \
                                                              assert sel() == 1 << k, f"seat {k}: lines {sel():07b}"
                                                          AssertionError: seat 0: lines 0000010
                                                          assert 2 == (1 << 0)
-                                                          +  where 2 = <function r02_seat_lines.<locals>.<lambda> at 0xffffbb28bec0>()
+                                                          +  where 2 = <function r02_seat_lines.<locals>.<lambda> at 0xffff9ad5bec0>()
 1144681.00ns INFO     cocotb.regression                  running r03_the_other_reader_stays_idle (3/3)
 1169021.00ns INFO     cocotb.regression                  r03_the_other_reader_stays_idle passed
 1169021.00ns INFO     cocotb.regression                  *******************************************************************************************************
                                                          ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
                                                          *******************************************************************************************************
-                                                         ** test_reader2.r01_three_ranges_give_the_period   PASS     1143901.00           2.05     557615.15  **
-                                                         ** test_reader2.r02_seat_lines                     FAIL         780.00           0.00     462019.67  **
-                                                         ** test_reader2.r03_the_other_reader_stays_idle    PASS       24340.00           0.05     532150.58  **
+                                                         ** test_reader2.r01_three_ranges_give_the_period   PASS     1143901.00           2.37     482334.88  **
+                                                         ** test_reader2.r02_seat_lines                     FAIL         780.00           0.01     151636.68  **
+                                                         ** test_reader2.r03_the_other_reader_stays_idle    PASS       24340.00           0.30      80965.34  **
                                                          *******************************************************************************************************
-                                                         ** TESTS=3 PASS=2 FAIL=1 SKIP=0                             1169021.00           2.16     541199.79  **
+                                                         ** TESTS=3 PASS=2 FAIL=1 SKIP=0                             1169021.00           2.75     425685.02  **
                                                          *******************************************************************************************************
                                                          
 make[1]: Leaving directory '/work/misfit33/test'

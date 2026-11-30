@@ -1,0 +1,11 @@
+pruebas A (13 de siempre + 3 del registro de asiento): (16, 16, 0, 0)
+pruebas B (lector 2 en el puesto 1, lineas de asiento): (3, 3, 0, 0)
+mutante: (3, 2, 1, 0)
+32 filas: NO cierra (DPL-0036 Detailed placement failed.; ultima linea: [15:50:47] ERROR    LibreLane will now quit.                     __main__.py:190)
+36 filas: cierra limpio | DRC 0, LVS 0, setup ws 5.67 ns, hold ws 0.12 ns, viol. setup 0, hold 0 | celdas 10040 um2 (+10.7 % frente al control de MISFIT-13), cable 38188 um, met4 bajo y = 90.88: 0.0 um, pines inferiores fuera de plantilla: []
+N1 (16 de 16 en A y 3 de 3 en B): cumplida
+N2 (el mutante hace fallar al menos una prueba de B): cumplida
+N3 (apuesta: el bloque de 32 filas cierra limpio): FALSA
+N4 (si no, el de 36 filas cierra limpio): cumplida
+N5 (celdas entre +2 y +7 % sobre el control de MISFIT-13): FALSA (+10.7 %)
+SE ADOPTA: misfit33_core de 36 filas

@@ -10,7 +10,7 @@ MODULE=test_misfit,test_seat TESTCASE= TOPLEVEL=tt_um_misfit TOPLEVEL_LANG=veril
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
      0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (devel)
      0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /usr/local/lib/python3.12/dist-packages/cocotb
-     0.00ns INFO     cocotb                             Seeding Python random module with 1796053606
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796053775
      0.00ns INFO     cocotb.regression                  Found test test_misfit.t01_reset_is_safe
      0.00ns INFO     cocotb.regression                  Found test test_misfit.t02_register_readback
      0.00ns INFO     cocotb.regression                  Found test test_misfit.t03_refused_when_not_armed_or_disabled
@@ -79,24 +79,24 @@ MODULE=test_misfit,test_seat TESTCASE= TOPLEVEL=tt_um_misfit TOPLEVEL_LANG=veril
 14696036.02ns INFO     cocotb.regression                  ************************************************************************************************************
                                                           ** TEST                                                STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
                                                           ************************************************************************************************************
-                                                          ** test_misfit.t01_reset_is_safe                        PASS         321.00           0.00     215903.75  **
-                                                          ** test_misfit.t02_register_readback                    PASS        1741.00           0.00     516208.64  **
-                                                          ** test_misfit.t03_refused_when_not_armed_or_disabled   PASS        3441.00           0.01     460414.21  **
-                                                          ** test_misfit.t04_selftest_internal_reference          PASS      100121.00           0.18     564532.08  **
-                                                          ** test_misfit.t05_only_the_selected_slot_is_touched    PASS        6481.00           0.01     486649.87  **
-                                                          ** test_misfit.t06_acquisition_and_resolution           PASS      229921.00           0.41     565228.94  **
-                                                          ** test_misfit.t07_calibration_seen_cell_not            PASS      205421.00           0.36     573037.98  **
-                                                          ** test_misfit.t08_twin_single_and_simultaneous         PASS      211541.00           0.37     564453.49  **
-                                                          ** test_misfit.t09_fault_injection_and_isolation        PASS      218401.00           0.38     571601.27  **
-                                                          ** test_misfit.t10_timeout_and_recovery                 PASS     5035921.00           8.84     569719.01  **
-                                                          ** test_misfit.t11_abort_disarm_and_reset_mid_run       PASS       30441.00           0.05     604408.19  **
-                                                          ** test_misfit.t12_unknown_cell_is_classified           PASS     8281641.00          14.62     566320.68  **
-                                                          ** test_misfit.t13_asynchronous_edge_phase_sweep        PASS      343281.00           0.61     563590.03  **
-                                                          ** test_seat.s01_seat_resets_to_zero_and_reads_back     PASS         981.00           0.00     480679.49  **
-                                                          ** test_seat.s02_old_map_untouched                      PASS        3341.00           0.01     509255.15  **
-                                                          ** test_seat.s03_seat_write_ignored_while_busy          PASS       23041.00           0.04     552464.53  **
+                                                          ** test_misfit.t01_reset_is_safe                        PASS         321.00           0.00     223020.67  **
+                                                          ** test_misfit.t02_register_readback                    PASS        1741.00           0.00     522899.21  **
+                                                          ** test_misfit.t03_refused_when_not_armed_or_disabled   PASS        3441.00           0.01     445533.25  **
+                                                          ** test_misfit.t04_selftest_internal_reference          PASS      100121.00           0.18     558605.61  **
+                                                          ** test_misfit.t05_only_the_selected_slot_is_touched    PASS        6481.00           0.01     472309.28  **
+                                                          ** test_misfit.t06_acquisition_and_resolution           PASS      229921.00           0.41     563892.37  **
+                                                          ** test_misfit.t07_calibration_seen_cell_not            PASS      205421.00           0.36     563307.23  **
+                                                          ** test_misfit.t08_twin_single_and_simultaneous         PASS      211541.00           0.38     553917.15  **
+                                                          ** test_misfit.t09_fault_injection_and_isolation        PASS      218401.00           0.39     566811.66  **
+                                                          ** test_misfit.t10_timeout_and_recovery                 PASS     5035921.00           8.97     561347.84  **
+                                                          ** test_misfit.t11_abort_disarm_and_reset_mid_run       PASS       30441.00           0.05     602613.86  **
+                                                          ** test_misfit.t12_unknown_cell_is_classified           PASS     8281641.00          14.87     557098.77  **
+                                                          ** test_misfit.t13_asynchronous_edge_phase_sweep        PASS      343281.00           0.61     559871.27  **
+                                                          ** test_seat.s01_seat_resets_to_zero_and_reads_back     PASS         981.00           0.00     442431.87  **
+                                                          ** test_seat.s02_old_map_untouched                      PASS        3341.00           0.01     502444.38  **
+                                                          ** test_seat.s03_seat_write_ignored_while_busy          PASS       23041.00           0.04     559264.83  **
                                                           ************************************************************************************************************
-                                                          ** TESTS=16 PASS=16 FAIL=0 SKIP=0                               14696036.02          26.24     560101.51  **
+                                                          ** TESTS=16 PASS=16 FAIL=0 SKIP=0                               14696036.02          26.51     554413.27  **
                                                           ************************************************************************************************************
                                                           
 make[1]: Leaving directory '/work/misfit33/test'
