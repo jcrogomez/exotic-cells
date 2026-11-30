@@ -6,9 +6,9 @@ set -e
 G=$(cd "$(dirname "$1")" && pwd)/$(basename "$1"); T=$2; mkdir -p "$3"; O=$(cd "$3" && pwd); : "${SKY130A:?}"
 docker run --rm -e T="$T" -v "$G":/in.gds:ro -v "$O":/work -v "$SKY130A":/pdk:ro hpretl/iic-osic-tools:2025.07 --skip bash -c '
   cd /work
-  klayout -b -rd input=/in.gds -rd top_cell=$T -rd report=mr.lyrdb -rd feol=true -rd beol=true -rd offgrid=true -r /pdk/libs.tech/klayout/drc/sky130A_mr.drc > mr.log 2>&1 || true
+  klayout -b -rd input=/in.gds -rd top_cell=$T -rd report=/work/mr.lyrdb -rd feol=true -rd beol=true -rd offgrid=true -r /pdk/libs.tech/klayout/drc/sky130A_mr.drc > mr.log 2>&1 || true
   sed "s/^FEOL    = false/FEOL    = true/" /pdk/libs.tech/klayout/drc/sky130A.lydrc > /tmp/full.lydrc
-  klayout -b -rd input=/in.gds -rd topcell=$T -rd report=full.lyrdb -r /tmp/full.lydrc > full.log 2>&1 || true' 2>&1 | grep -v "^\[INFO\]" || true
+  klayout -b -rd input=/in.gds -rd topcell=$T -rd report=/work/full.lyrdb -r /tmp/full.lydrc > full.log 2>&1 || true' 2>&1 | grep -v "^\[INFO\]" || true
 cuenta() { python3 - "$1" <<'P'
 import re,sys,collections,os
 p=sys.argv[1]

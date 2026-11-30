@@ -1,2 +1,5 @@
 68aaedbcb97f5e84349d186ff10a5f464be79f34772771b83dcfae4a92cf0f19  cells/preregistros/MISFIT-35_2026-11-30_puertas_y_klayout.md
 # sellado 2026-11-30 13:20:26 EST, antes de la primera corrida (sin pasada de desarrollo)
+# --- enmienda 1 ---
+3712983805a0f75be6bb74619d2e4b8350c4be24bd68c0b1b11d7fff0ccfede3  cells/preregistros/MISFIT-35_2026-11-30_puertas_y_klayout.md
+# enmienda 1 sellada 2026-11-30 13:34:47 EST, antes de repetir la parte de KLayout

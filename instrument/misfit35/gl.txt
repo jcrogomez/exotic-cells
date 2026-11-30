@@ -1,0 +1,45 @@
+rm -f results.xml
+"make" -f /usr/local/lib/python3.12/dist-packages/cocotb/share/makefiles/Makefile.sim results.xml
+make[1]: Entering directory '/work/misfit35'
+mkdir -p sim_build
+/foss/tools/bin/iverilog -o sim_build/sim.vvp -D COCOTB_SIM=1 -s tb_misfit33 -g2012 -DFUNCTIONAL -DUNIT_DELAY=#1 -DSIM  /pdk/libs.ref/sky130_fd_sc_hd/verilog/primitives.v /pdk/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v /nl.v /work/reader2/reader2_slot.v /work/reader2/reader2_loop_model.v /work/misfit35/tb_gl.v
+rm -f results.xml
+MODULE=test_reader2,test_gl TESTCASE= TOPLEVEL=tb_misfit33 TOPLEVEL_LANG=verilog \
+         /foss/tools/bin/vvp -M /usr/local/lib/python3.12/dist-packages/cocotb/libs -m libcocotbvpi_icarus   sim_build/sim.vvp  
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:79   in set_program_name_in_venv        Did not detect Python virtual environment. Using system-wide Python interpreter
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:101  in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 13.0 (devel)
+     0.00ns INFO     cocotb                             Running tests with cocotb v1.9.2 from /usr/local/lib/python3.12/dist-packages/cocotb
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796062837
+     0.00ns INFO     cocotb.regression                  Found test test_reader2.r01_three_ranges_give_the_period
+     0.00ns INFO     cocotb.regression                  Found test test_reader2.r02_seat_lines
+     0.00ns INFO     cocotb.regression                  Found test test_reader2.r03_the_other_reader_stays_idle
+     0.00ns INFO     cocotb.regression                  Found test test_gl.g01_seat_reads_back
+     0.00ns INFO     cocotb.regression                  Found test test_gl.g02_old_map_untouched
+     0.00ns INFO     cocotb.regression                  Found test test_gl.g03_seat_write_ignored_while_busy
+     0.00ns INFO     cocotb.regression                  running r01_three_ranges_give_the_period (1/6)
+1143941.00ns INFO     cocotb.regression                  r01_three_ranges_give_the_period passed
+1143941.00ns INFO     cocotb.regression                  running r02_seat_lines (2/6)
+1146961.00ns INFO     cocotb.regression                  r02_seat_lines passed
+1146961.00ns INFO     cocotb.regression                  running r03_the_other_reader_stays_idle (3/6)
+1171321.00ns INFO     cocotb.regression                  r03_the_other_reader_stays_idle passed
+1171321.00ns INFO     cocotb.regression                  running g01_seat_reads_back (4/6)
+1172302.00ns INFO     cocotb.regression                  g01_seat_reads_back passed
+1172302.00ns INFO     cocotb.regression                  running g02_old_map_untouched (5/6)
+1175923.00ns INFO     cocotb.regression                  g02_old_map_untouched passed
+1175923.00ns INFO     cocotb.regression                  running g03_seat_write_ignored_while_busy (6/6)
+1198964.01ns INFO     cocotb.regression                  g03_seat_write_ignored_while_busy passed
+1198964.01ns INFO     cocotb.regression                  *******************************************************************************************************
+                                                         ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                         *******************************************************************************************************
+                                                         ** test_reader2.r01_three_ranges_give_the_period   PASS     1143941.00           3.17     361426.51  **
+                                                         ** test_reader2.r02_seat_lines                     PASS        3020.00           0.01     347692.96  **
+                                                         ** test_reader2.r03_the_other_reader_stays_idle    PASS       24360.00           0.08     319878.18  **
+                                                         ** test_gl.g01_seat_reads_back                     PASS         981.00           0.00     326246.15  **
+                                                         ** test_gl.g02_old_map_untouched                   PASS        3621.00           0.01     334263.12  **
+                                                         ** test_gl.g03_seat_write_ignored_while_busy       PASS       23041.00           0.06     363745.38  **
+                                                         *******************************************************************************************************
+                                                         ** TESTS=6 PASS=6 FAIL=0 SKIP=0                             1198964.01           3.70     324122.52  **
+                                                         *******************************************************************************************************
+                                                         
+make[1]: Leaving directory '/work/misfit35'

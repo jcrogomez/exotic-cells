@@ -11,3 +11,6 @@ b24f0da1af5ebbfed7cdca0a93b530767967a3c3a8cab1916803593a020dcf80  ../misfit29/ma
 158886698abc7e03465d88bee3d4916b85140c5f67e25aa2cd950316b3a3dee7  ../misfit29/macro_p1/reader2_macro.gds
 8b2685847dda5ccd8527865f8b79b38bf581b74748b8db8f90f15b1435cda1c3  ../misfit34/tesela/tt_um_misfit34.gds
 # sellado 2026-11-30 13:20:26 EST, antes de la primera corrida
+# --- enmienda 1 ---
+b87f80c23e048393ee7a3fb99dd5906f9c4536a61973983ef7b44c1946822ac7  ../../instrument/misfit35/klayout.sh
+# sellado 2026-11-30 13:34:47 EST

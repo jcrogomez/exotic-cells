@@ -62,3 +62,14 @@ ejecutado). Icarus con cocotb, KLayout de `hpretl/iic-osic-tools:2025.07`, PDK 8
 ## Qué no decide
 
 Nada del calibrador, que es lo siguiente; ni acoplos, ni ruido.
+
+## Enmienda 1 (2026-11-30, tras la primera corrida; el texto de arriba no se toca)
+
+**Qué pasó.** La primera corrida (commit siguiente al sellado, tal como salió) dio V1 y V2 cumplidas y la parte de
+KLayout **inválida**: los dos decks corrieron enteros pero no pudieron escribir su informe (`Unable to open file:
+/mr.lyrdb (errno=13)`). Mi guion daba la ruta del informe relativa y KLayout la resuelve junto al GDS de entrada, que
+estaba montado solo para lectura. No he visto ningún recuento de violaciones: los logs no lo imprimen.
+
+**Qué cambia.** Solo `instrument/misfit35/klayout.sh`: la ruta del informe pasa a ser absoluta (`/work/…`). Mismos
+decks, mismos GDS, mismas predicciones V3 y V4, mismas reglas. Las pruebas de puertas no se repiten: valen las de la
+primera corrida. Los informes vacíos de la primera corrida se conservan como `kl_*_p1/`.
