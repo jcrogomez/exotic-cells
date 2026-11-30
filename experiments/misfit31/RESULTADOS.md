@@ -83,3 +83,9 @@ calibración con fuente ideal de MISFIT-29, y en esa esquina no tengo una segund
 
 El generador de fases en celdas; la unión física con el macro y su masa; el rango alto por encima de 200 nA; ruido y
 desajuste.
+
+## Corrección posterior (2026-11-30, al unir `r2cal` al macro en MISFIT-36)
+
+El tamaño de `r2cal` que di arriba está mal: leí la caja de Magic (`BBOX -36 -640 1808 524`, en unidades de 5 nm) como
+si fueran centésimas de micra. **La celda mide 9,22 × 5,82 µm**, no 18,4 × 11,6. Ningún veredicto dependía de ese
+número.
