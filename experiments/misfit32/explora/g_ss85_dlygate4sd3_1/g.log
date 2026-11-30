@@ -1,0 +1,23 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * misfit-32 exploracion: generador de fases de celdas, solo, ss 85 c, retardo dlygate4sd3_1
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 85.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00 Reference value :  4.57500e-09 Reference value :  7.39500e-09 Reference value :  1.13550e-08 Reference value :  1.53450e-08 Reference value :  1.92350e-08 Reference value :  2.23750e-08 Reference value :  2.53250e-08 Reference value :  2.92250e-08 Reference value :  3.31350e-08 Reference value :  3.68450e-08 Reference value :  4.01850e-08 Reference value :  4.40150e-08 Reference value :  4.65750e-08 Reference value :  5.14750e-08 Reference value :  5.48050e-08 Reference value :  5.83450e-08
+No. of Data Rows : 6044
+t1f                 =  3.240984e-08
+t2r                 =  3.313954e-08
+t2f                 =  2.233654e-08
+t1r                 =  4.309982e-08
+tbr                 =  3.249987e-08
+m12 = 7.297000e-10
+m21 = 2.076328e-08
+skb = 9.003000e-11
+ngspice-44.2 done

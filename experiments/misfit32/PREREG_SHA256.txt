@@ -1,0 +1,2 @@
+d18e6828965b3d9bdafb29a5085633c7dfabe01b96792a3b16f159e78bb467b5  cells/preregistros/MISFIT-32_2026-11-30_fases_del_calibrador.md
+# sellado 2026-11-30 07:59:21 EST, antes de correr ningun deck de la lista
