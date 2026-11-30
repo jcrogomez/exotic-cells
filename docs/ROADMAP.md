@@ -115,6 +115,10 @@ This page is the single to-do list. What goes on the first tile and its tests, i
   reads as in MISFIT-28 (24 of 24 within 1.4 %), seat position and an unselected seat do not matter; adopted. One
   prediction false: LVS misses a cut ground, now covered by a tap-less LVS copy with two mutants
   ([report](../experiments/misfit29/RESULTADOS.md)).
+- 2026-11-29 · MISFIT-30: calibration from the clock: a switched 2 fF capacitor as a seat (schematic, on the extracted
+  macro) gives known current ratios from 150 pA to 150 nA, read within 0.8 % in four corners; adopted for the low range.
+  One prediction false: the charge per packet moves −7..+13 % between corners, so the absolute scale is loose
+  ([report](../experiments/misfit30/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).

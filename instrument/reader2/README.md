@@ -54,6 +54,10 @@ The difference removes the first interval, which is several periods long because
   match. Extracted whole it reads as the unit did (out-of-sample within −1.33..+1.19 %), the farthest seat like the
   nearest, and current into an unselected seat gives no edge. Magic's LVS does not see a cut ground strap (grounds merge
   through the substrate): ground continuity is checked with `macro/lvs_masa.sh`.
+- **Calibration** ([MISFIT-30](../../experiments/misfit30/RESULTADOS.md), schematic only): a seat with a 2 fF capacitor
+  switched by the divided clock gives current ratios from about 150 pA to 150 nA; the reader reads them within ±0.8 %.
+  The absolute scale (charge per packet) moves −7..+13 % between corners and cannot be checked on the chip. Nothing
+  calibrates the high range above about 200 nA yet.
 - **Not done:** noise; start-up without initial conditions; supply other than 1.8 V on the extracted unit; `xb` at 4096
   and `src` = 3; KLayout rule check on the unit and the macro; 64 seats in layout; wire resistance. Whether the tap values give enough counts over the whole current range at
   the chip's clock is not computed here.
