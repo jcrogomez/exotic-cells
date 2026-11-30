@@ -129,6 +129,9 @@ This page is the single to-do list. What goes on the first tile and its tests, i
 - 2026-11-30 · MISFIT-33: the core with two readers: reader 2 on slot 1 and a seat register, all old tests passing from
   the same file; the block needs 36 rows instead of 32 (161 × 97.92 µm), closes clean; two of five predictions false
   ([report](../experiments/misfit33/RESULTADOS.md)).
+- 2026-11-30 · MISFIT-34: first tile with both readers (1×2 trial): core, XC-19 slot macro and reader 2's macro; rule-clean,
+  LVS match, precheck 15 of 15; an unjoined macro ground, invisible to LVS since MISFIT-04, is now caught by comparing two
+  flat extractions; six of six predictions held, five of them not blind ([report](../experiments/misfit34/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).
