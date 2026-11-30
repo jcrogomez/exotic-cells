@@ -1,0 +1,16 @@
+ef3e5d3fc0652ea7206400d2488a1e6b420a7368ac5577854b4b3663ae62ecfb  corre.sh
+6747ccc030dbd645023a64b22e912022cac329ba8c91754a04f86712398b7052  analiza33.py
+da1e9ba2505dbf2ad0aa9b3c47ed37a9027256b316463d6e42aa687c21bcee46  ../../instrument/misfit33/misfit_core.v
+f6d234ff242cc5df7e1ec1adaedd8ce7fbb8a87de7e29c97d46b1dfbc63d74c4  ../../instrument/misfit33/misfit33_core.v
+e16ace041254a834b2569c1da3b31bb05d8dbdb35d68f29de1c7749ac4e0e9a2  ../../instrument/misfit33/e7_decoder.v
+e1cb0d5d6bdddea7fae36661ffd394f800256dff02e6787f654039fdbdd35342  ../../instrument/misfit33/gen_def.py
+b51781cdded5bc9bcdf2020c2581da44ec03673637d502256c32e4edff808778  ../../instrument/misfit33/config.json
+b0f443392113cc37ce708b71147000bd957a7c6d27ab133998ba5e50755be310  ../../instrument/misfit33/test/run.sh
+765aa9837eadbfedfc8d8073bb80964aa288911fc2c80c3675d173569f4a7aeb  ../../instrument/misfit33/test/test_misfit.py
+c03c1602bd4cdad46f17b364652dd0594735df3c31fcf0c573b7d277612978ce  ../../instrument/misfit33/test/test_seat.py
+4fc5cd343d638060cff957e6561717fb03bf9335887d268e66a2f991af7fea61  ../../instrument/misfit33/test/test_reader2.py
+896df9b9eb4a121d4032c87db3b38a56af21ac9535ee5bced1438d5b1d61d8d7  ../../instrument/misfit33/test/tt_um_misfit.v
+72e0025d064023caa7f9ce42a20c1f31ab6548785c6f10e5e07b026aaca0a955  ../../instrument/misfit33/test/tb_misfit33.v
+9ae6fd82e62ef20f49aae8ef41d3fd89ef72c0ae66966fc914089814650c0d69  ../../instrument/reader2/reader2_slot.v
+b39fbc7a57f257f3b7218ba8da8cc6f098cb96bf7c12667a71c6fb33fa238bbc  ../../instrument/reader2/reader2_loop_model.v
+# sellado 2026-11-30 10:49:02 EST, antes de la corrida oficial. Pasada de desarrollo de las pruebas declarada en el prerregistro.
