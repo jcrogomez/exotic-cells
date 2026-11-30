@@ -1,0 +1,14 @@
+inicio (enmienda 1, solo KLayout) 2026-11-30 13:35:11 EST
+reader2_unit | KLayout mr: 0 | KLayout full: 0
+reader2_macro | KLayout mr: 0 | KLayout full: 0
+tt_um_misfit34 | KLayout mr: 0 | KLayout full: 0
+puertas: {'gl': '6 PASS=6 FAIL=0 SKIP=0', 'gl_mut': '6 PASS=5 FAIL=1 SKIP=0'}
+reader2_unit | KLayout mr: 0 | KLayout full: 0
+reader2_macro | KLayout mr: 0 | KLayout full: 0
+tt_um_misfit34 | KLayout mr: 0 | KLayout full: 0
+V1 (netlist de puertas del nucleo colocado: 6 de 6): cumplida
+V2 (con dos lineas de asiento cambiadas falla al menos una): cumplida
+V3 (deck de fabricacion de KLayout: 0 en unidad, macro y tesela): cumplida: [0, 0, 0]
+V4 (apuesta sin base: deck completo con las reglas de frente activadas, 0 en los tres): cumplida: [0, 0, 0]
+corrida valida
+fin 2026-11-30 13:48:00 EST

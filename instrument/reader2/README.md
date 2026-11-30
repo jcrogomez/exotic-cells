@@ -64,7 +64,7 @@ The difference removes the first interval, which is several periods long because
   Phase generator specified in schematic ([MISFIT-32](../../experiments/misfit32/RESULTADOS.md)): cross-coupled NORs with
   delay cells; the packet is insensitive to dead time and moves about 1.3 % per 100 ps of skew between `P1` and `P1B`.
 - **Not done:** noise; start-up without initial conditions; supply other than 1.8 V on the extracted unit; `xb` at 4096
-  and `src` = 3; KLayout rule check on the unit and the macro; 64 seats in layout; wire resistance. Whether the tap values give enough counts over the whole current range at
+  and `src` = 3; 64 seats in layout; wire resistance. Whether the tap values give enough counts over the whole current range at
   the chip's clock is not computed here.
 - The seats hang from `x`; their select lines come from the core as in MISFIT-13.
 

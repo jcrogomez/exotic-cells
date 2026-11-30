@@ -257,3 +257,9 @@ experiments/misfit33/harden_r36.log | MISFIT-33, 36 rows: closes clean (m33.txt)
 experiments/misfit34/explora/harden_dev.log | MISFIT-34 development run of the re-placed core: closes clean; the flagged lines are flow warnings and informational checker lines
 experiments/misfit34/harden.log | MISFIT-34 official run of the re-placed core (m34.txt gives the verdict); the flagged lines are flow warnings and informational checker lines
 experiments/misfit34/precheck.log | MISFIT-34, Tiny Tapeout precheck log of the healthy tile: 15 of 15 pass (precheck_results.md); the flagged line is the summary "0 total error(s)"
+experiments/misfit35/kl_unidad_p1/mr.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit35/kl_unidad_p1/full.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit35/kl_macro_p1/mr.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit35/kl_macro_p1/full.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit35/kl_tesela_p1/mr.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit35/kl_tesela_p1/full.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1

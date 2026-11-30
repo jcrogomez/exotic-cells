@@ -132,6 +132,9 @@ This page is the single to-do list. What goes on the first tile and its tests, i
 - 2026-11-30 · MISFIT-34: first tile with both readers (1×2 trial): core, XC-19 slot macro and reader 2's macro; rule-clean,
   LVS match, precheck 15 of 15; an unjoined macro ground, invisible to LVS since MISFIT-04, is now caught by comparing two
   flat extractions; six of six predictions held, five of them not blind ([report](../experiments/misfit34/RESULTADOS.md)).
+- 2026-11-30 · MISFIT-35: the placed core's gate netlist passes the reader 2 and seat tests; reader 2's unit, its macro
+  and the tile give 0 in both KLayout decks; four of four blind predictions held, one script fault amended
+  ([report](../experiments/misfit35/RESULTADOS.md)).
 - 2026-11-27 · MISFIT-26: the placed block extracted and simulated: calibrates as before, but the loop lacks hysteresis
   and at 100–316 pA the counter miscounts or the oscillator stops; block not accepted, three of eight predictions false
   ([report](../experiments/misfit26/RESULTADOS.md)).
