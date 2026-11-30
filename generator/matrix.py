@@ -415,10 +415,62 @@ def build_reader2(table, pitch_delta=0.0):
     return name, "\n".join(head + t.l + tail) + "\n", "\n".join(ref) + "\n", "\n".join(csv) + "\n"
 
 
+def build_calseat(table, pitch_delta=0.0):
+    """Reader 2, calibration seats (MISFIT-31): a switched capacitor. Per seat: a pass gate between the reader node X and an island
+    CZ (nfet on P1_k, pfet on P1B_k in its own n-well on VDD), an nfet from CZ to GND on P2_k, and optionally a poly plate on CZ
+    under a grounded li plate. The capacitor is not a device: it is the wiring and junction capacitance of CZ, read from the
+    extraction. Each clock cycle moves one packet C(CZ) x v(X) from X to ground. All three transistors are 0.42/0.15.
+    Seats: {"id": ..., "plate": 4.0}   plate = length of the poly plate in um (height 1.85); 0 or absent = no plate."""
+    name = table["name"]; yx0, yx1 = 1.70, 2.07; yv0, yv1 = 2.27, 2.62; t = Tcl(); x = 0.0; rows = []; ref = []; xmax = 0.0
+    for k, s in enumerate(table["seats"]):
+        pl = float(s.get("plate", 0.0)); X = lambda v: x + v
+        # nfets: X . P1 . CZ . P2 . GND on one strip
+        t.r("ndiff", X(0), -1.96, X(1.35), -1.54)
+        for gx in (0.30, 0.90):
+            t.r("poly", X(gx), -2.09, X(gx + 0.15), -1.41); t.r("poly", X(gx), -2.62, X(gx + 0.34), -2.09)
+            t.r("polycont", X(gx + 0.09), -2.54, X(gx + 0.26), -2.37); t.r("locali", X(gx + 0.09), -2.62, X(gx + 0.26), -2.29)
+            t.r("viali", X(gx + 0.09), -2.54, X(gx + 0.26), -2.37); cx, cy = X(gx + 0.175), -2.455
+            t.r("metal1", cx - 0.20, cy - 0.20, cx + 0.20, cy + 0.20); t.r("via1", cx - 0.13, cy - 0.13, cx + 0.13, cy + 0.13)
+            t.r("metal2", cx - 0.18, -3.20, cx + 0.18, cy + 0.18); t.pin(("P1_" if gx < 0.5 else "P2_") + str(k), "metal2", cx - 0.18, -3.20, cx + 0.18, -2.90)
+        for cx0 in (0.04, 0.585, 1.14): t.r("ndiffc", X(cx0), -1.90, X(cx0 + 0.17), -1.60)
+        # pfet in its own well: X . P1B . CZ
+        t.r("pdiff", X(0), 0, X(0.795), 0.42); t.r("poly", X(0.30), -0.13, X(0.45), 0.68); t.r("poly", X(0.30), 0.68, X(0.64), 1.21)
+        t.r("pdiffc", X(0.04), 0.06, X(0.21), 0.36); t.r("pdiffc", X(0.585), 0.06, X(0.755), 0.36)
+        t.r("polycont", X(0.39), 0.76, X(0.56), 0.93); t.r("locali", X(0.39), 0.68, X(0.56), 1.01); t.r("viali", X(0.39), 0.76, X(0.56), 0.93)
+        t.r("metal1", X(0.275), 0.645, X(1.88), 1.045); t.r("via1", X(1.55), 0.715, X(1.81), 0.975)   # P1B: metal 1 to the right, metal 2 down
+        t.r("metal2", X(1.50), -3.20, X(1.86), 1.025); t.pin(f"P1B_{k}", "metal2", X(1.50), -3.20, X(1.86), -2.90)
+        t.r("nsubdiff", X(1.065), 0, X(1.485), 0.42); t.r("nsubdiffcont", X(1.19), 0.06, X(1.36), 0.36)
+        t.r("locali", X(1.19), -0.02, X(1.36), yv0 + 0.26); t.r("viali", X(1.19), yv0 + 0.09, X(1.36), yv0 + 0.26)   # well tap -> VDD rail
+        t.r("nwell", X(-WENC), -WENC, X(1.485 + WENC), 0.66)                             # 0.84 tall (nwell.1)
+        # nets on li
+        t.r("locali", X(0.04), -1.98, X(0.21), yx0 + 0.33); t.r("viali", X(0.04), yx0 + 0.10, X(0.21), yx0 + 0.27)   # X
+        t.r("locali", X(0.585), -1.98, X(0.755), 0.44)                                                           # CZ
+        t.r("locali", X(1.14), -1.98, X(1.31), -0.60); t.r("viali", X(1.14), -0.86, X(1.31), -0.69)                  # GND
+        t.r("psubdiff", X(1.62), -1.96, X(2.04), -1.54); t.r("psubdiffcont", X(1.745), -1.90, X(1.915), -1.60)
+        t.r("locali", X(1.745), -1.98, X(1.915), -0.60); t.r("viali", X(1.745), -0.86, X(1.915), -0.69)
+        xe = 2.04
+        if pl > 0:                                                                 # poly plate on CZ, grounded li plate over it
+            p0 = 2.30; p1 = p0 + pl
+            t.r("poly", X(p0), -0.45, X(p1), 1.40); t.r("polycont", X(p0 + 0.08), -0.40, X(p0 + 0.25), -0.23)
+            t.r("locali", X(0.585), -0.40, X(p0 + 0.33), -0.23)
+            t.r("locali", X(p0 + 0.55), -0.45, X(p1), 1.40); t.r("locali", X(p0 + 0.80), -0.60, X(p0 + 0.97), -0.45)
+            t.r("viali", X(p0 + 0.80), -0.86, X(p0 + 0.97), -0.69); t.r("locali", X(p0 + 0.80), -0.94, X(p0 + 0.97), -0.60)
+            xe = p1
+        ref += [f"XN{k} X P1_{k} cz{k} GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15", f"XP{k} X P1B_{k} cz{k} VDD sky130_fd_pr__pfet_01v8 w=0.42 l=0.15",
+                f"XR{k} cz{k} P2_{k} GND GND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15"]
+        rows.append(dict(seat=k, id=s["id"], x=round(x, 3), plate=pl)); xmax = x + xe; x = xmax + JGAP + pitch_delta
+    for y0, y1, n in ((yx0, yx1, "X"), (yv0, yv1, "VDD"), (-0.95, -0.60, "GND")):
+        t.r("metal1", 0, y0, xmax, y1); t.pin(n, "metal1", 0, y0, 0.40, y1)
+    head, tail = frame(name); pins = " ".join(f"P1_{r['seat']} P1B_{r['seat']} P2_{r['seat']}" for r in rows)
+    ref = [f"* Reference for LVS, generated from table '{name}'. Do not edit by hand.", f".subckt {name} X VDD GND {pins}"] + ref + [".ends"]
+    csv = ["seat,id,x_um,plate_um,pins"] + [f"{r['seat']},{r['id']},{r['x']},{r['plate']},P1_{r['seat']} P1B_{r['seat']} P2_{r['seat']}" for r in rows]
+    return name, "\n".join(head + t.l + tail) + "\n", "\n".join(ref) + "\n", "\n".join(csv) + "\n"
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]; pd = 0.0
     if "--pitch-delta" in a: i = a.index("--pitch-delta"); pd = -abs(float(a[i + 1])); del a[i:i + 2]
     table = json.load(open(a[0])); out = a[1]; os.makedirs(out, exist_ok=True)
-    name, tcl, ref, csv = {"njunction": build_junction, "pjunction": build_wjunction, "fgate": build_fgate, "reader2": build_reader2}.get(table.get("kind"), build)(table, pd)
+    name, tcl, ref, csv = {"njunction": build_junction, "pjunction": build_wjunction, "fgate": build_fgate, "reader2": build_reader2, "calseat": build_calseat}.get(table.get("kind"), build)(table, pd)
     for suf, txt in ((".tcl", tcl), ("_ref.spice", ref), ("_seats.csv", csv)): open(os.path.join(out, name + suf), "w").write(txt)
     print(f"ok {name}: {csv.count(chr(10)) - 1} seats -> {out}")

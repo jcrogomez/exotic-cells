@@ -1,0 +1,9 @@
+f66363c84841dc750d6fab0abb0045f54c3fae354677d698508b79bb9fbf31f7  corre_fisico.sh
+d22736921f606575f6aea5da744995abb5ab6061941c8b88eed5683438e60cd3  ../../generator/matrix.py
+95b2f1fdd7a89d7e1be1aef43dfdf4f716d1532185010345656ade63a5ed04cb  ../../generator/tables/r2cal.json
+2aa0250782d21681c83a30789a8a6aa2bb97b66e8d67968eda0efdea541496ef  ../../generator/run.sh
+f3301e9c0aeb42edeb16ea1dd7c6a7228a7e49ae55555d327d1dab5aac90659e  gen31.py
+ec0ddd5e8e5d8831ce2deaf245081fca27d9a7fc9a0aa787db07be59ac6457a4  analiza31.py
+6a1e46240745ba1cf943fc9a6ead6511e0ce56d6465a5884732d5adfb2057814  analiza29_fit.py
+b9a78338f0250ae1a516c3d9c7ecd0704f25d26bd551afc8982756e61c6154f5  corre.sh
+# sellado 2026-11-29 20:37:54 EST, antes de ejecutar corre_fisico.sh

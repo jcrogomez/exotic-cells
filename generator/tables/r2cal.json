@@ -1,0 +1,8 @@
+{
+ "name": "r2cal",
+ "kind": "calseat",
+ "seats": [
+  {"id": "FINE", "plate": 0},
+  {"id": "COARSE", "plate": 3.2}
+ ]
+}
