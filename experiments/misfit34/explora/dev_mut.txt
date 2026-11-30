@@ -1,0 +1,8 @@
+inicio 2026-11-30 12:32:20 EST
+noVDD2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+noGND2: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 988; nets they fall on: ['reader2_macro_0.VGND']
+selcruz: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+noGND1: DRC-GDS tt_um_misfit34 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 92; nets they fall on: ['xc19_slot_w_0.GND']
+noEN: DRC-GDS tt_um_misfit34 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 16138; terminals on VGND 7609; terminals that are the substrate itself: 3; terminals that reach VGND only through the substrate: 0
+precheck: pasa; fallan: ; pasan: 15
+fin 2026-11-30 12:37:44 EST

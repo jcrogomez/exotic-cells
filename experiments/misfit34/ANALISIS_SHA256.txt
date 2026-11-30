@@ -1,0 +1,15 @@
+633032abeabf44c1504f4c07bfc93f81dc22d97c8c6a014e10c9b1a175247ac2  corre.sh
+695b0497001fd7a88bc670fb6bc5da55c6427d070d57612e81c042dbb3c129d3  analiza34.py
+3fc6d7e9c3fb5db2c4614d76817a74c9e2a964082dc5a7c4582c2fd6ab346c4f  ../../instrument/misfit34/gen_def.py
+22c93b6aad81bb1fe95632944c94a99b339ff7c4bb8d346573619bc1db71f3a2  ../../instrument/misfit34/harden.sh
+8dd829feb0b5b7dda196b10dcf8eafccbbbd9036f2dda0458b0d63fd243df7c5  ../../instrument/misfit34/gen_assemble.py
+106e46903dc8cd9c11a375bf69098cf0c8c333546974266b6c89b6332b00eeac  ../../instrument/misfit34/top_ref.v
+c0623c6fb6ba8e60ab30733ae7991cb74ea8bd4a25ae4de20b13897f8ec895c0  ../../instrument/misfit34/lvs.sh
+0e0f5f97820b208399694c45bbf5540777f5e79af8289a1ac5cd315c4be7aa72  ../../instrument/misfit34/masa.py
+b51781cdded5bc9bcdf2020c2581da44ec03673637d502256c32e4edff808778  ../../instrument/misfit33/config.json
+da1e9ba2505dbf2ad0aa9b3c47ed37a9027256b316463d6e42aa687c21bcee46  ../../instrument/misfit33/misfit_core.v
+f6d234ff242cc5df7e1ec1adaedd8ce7fbb8a87de7e29c97d46b1dfbc63d74c4  ../../instrument/misfit33/misfit33_core.v
+e16ace041254a834b2569c1da3b31bb05d8dbdb35d68f29de1c7749ac4e0e9a2  ../../instrument/misfit33/e7_decoder.v
+158886698abc7e03465d88bee3d4916b85140c5f67e25aa2cd950316b3a3dee7  ../misfit29/macro_p1/reader2_macro.gds
+47ee88e1ab541a4c90df7b5ec9d327938b7a1bc9bdd53185e60aec4dc9dcb026  ../../cells/xc19_slot_w/xc19_slot_w.gds
+# sellado 2026-11-30 12:38:46 EST, antes de la pasada oficial. Desarrollo declarado en el prerregistro (explora/).
