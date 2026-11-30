@@ -1,0 +1,61 @@
+inicio 2026-11-30 14:01:35 EST
+a: TESTS=16 PASS=16 FAIL=0 SKIP=0
+b: TESTS=5 PASS=5 FAIL=0 SKIP=0
+m: TESTS=5 PASS=4 FAIL=1 SKIP=0
+empieza 2026-11-30 14:02:18 EST
+acaba 2026-11-30 14:03:03 EST rc=2
+empieza 2026-11-30 14:03:03 EST
+acaba 2026-11-30 14:14:11 EST rc=0
+filas: 40
+fasecruz: DRC-GDS reader2c_macro violations=0 | Final result: Top level cell failed pin matching. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+noGNDcal: DRC-GDS reader2c_macro violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 2; nets they fall on: ['r2cal_0.GND']
+noVDDcal: DRC-GDS reader2c_macro violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+noXcal: DRC-GDS reader2c_macro violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+ok: DRC-GDS reader2c_macro violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+fasecorta: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+fasecruz: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+noEN: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+noGND1: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 92; nets they fall on: ['xc19_slot_w_0.GND']
+noGND2: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 990; nets they fall on: ['reader2c_macro_0.VGND']
+noVDD2: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+ok: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+selabierto: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+selcruz: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+precheck: pasa; pasan 15; fallan 0
+gl: TESTS=8 PASS=8 FAIL=0 SKIP=0
+reader2c_macro | KLayout mr: 0 | KLayout full: 0
+tt_um_misfit36 | KLayout mr: 0 | KLayout full: 0
+pruebas A: (16, 16, 0, 0); pruebas B: (5, 5, 0, 0); mutante: (5, 4, 1, 0); puertas: (8, 8, 0, 0)
+36 filas: NO cierra (DPL-0036 Detailed placement failed.)
+40 filas: cierra limpio | DRC 0, LVS 0, setup ws 3.21 ns, hold ws 0.12 ns, viol. setup 0, hold 0 | celdas 10670 um2, met4 bajo y = 101.76: 0.0 um, pines inferiores fuera de plantilla: [], generadores de fases intactos (14 celdas): True
+macro:
+  ok: DRC-GDS reader2c_macro violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+  noXcal: DRC-GDS reader2c_macro violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+  noGNDcal: DRC-GDS reader2c_macro violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 2; nets they fall on: ['r2cal_0.GND']
+  noVDDcal: DRC-GDS reader2c_macro violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+  fasecruz: DRC-GDS reader2c_macro violations=0 | Final result: Top level cell failed pin matching. | property errors: 0 | masa: devices 1287; terminals on VGND 990; terminals that are the substrate itself: 0; terminals that reach VGND only through the substrate: 0
+tesela:
+  ok: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  noGND2: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 990; nets they fall on: ['reader2c_macro_0.VGND']
+  noVDD2: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  selcruz: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  noGND1: DRC-GDS tt_um_misfit36 violations=0 | Final result: Circuits match uniquely. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 92; nets they fall on: ['xc19_slot_w_0.GND']
+  noEN: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  selabierto: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  fasecruz: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+  fasecorta: DRC-GDS tt_um_misfit36 violations=0 | Final result: Netlists do not match. | property errors: 0 | masa: devices 17674; terminals on VGND 8378; terminals that are the substrate itself: 1; terminals that reach VGND only through the substrate: 0
+precheck: pasa; pasan 15; fallan 0
+reader2c_macro | KLayout mr: 0 | KLayout full: 0
+tt_um_misfit36 | KLayout mr: 0 | KLayout full: 0
+W1 (pruebas: A 16 de 16, B 5 de 5, y el mutante hace fallar alguna): cumplida
+W2 (el nucleo con calibrador no cierra en 36 filas y cierra limpio en 40, con los 14 celdas de los generadores intactas): cumplida
+W3 (macro con calibrador: 0 violaciones, LVS coincide, masa continua): cumplida
+W4 (a ciegas, macro: noXcal, noVDDcal y fasecruz no coinciden en LVS; noGNDcal coincide y la comprobacion de masa lo marca): cumplida
+W5 (tesela con calibrador: 0 violaciones, LVS coincide, masa continua): cumplida
+W6 (a ciegas, tesela: seis mutantes de cableado no coinciden en LVS; los dos de masa coinciden y la comprobacion de masa los marca): cumplida
+W7 (a ciegas: precheck 15 de 15): cumplida
+W8 (a ciegas: netlist de puertas del nucleo colocado, 8 de 8): cumplida
+W9 (a ciegas: los dos decks de KLayout dan 0 en el macro y en la tesela): cumplida: [0, 0, 0, 0]
+SE ADOPTA: la tesela de ensayo con el calibrador dentro
+pasada valida
+fin 2026-11-30 14:40:12 EST
