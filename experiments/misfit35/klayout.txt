@@ -1,0 +1,15 @@
+  cd /work
+  klayout -b -rd input=/in.gds -rd top_cell=$T -rd report=mr.lyrdb -rd feol=true -rd beol=true -rd offgrid=true -r /pdk/libs.tech/klayout/drc/sky130A_mr.drc > mr.log 2>&1 || true
+  sed "s/^FEOL    = false/FEOL    = true/" /pdk/libs.tech/klayout/drc/sky130A.lydrc > /tmp/full.lydrc
+  klayout -b -rd input=/in.gds -rd topcell=$T -rd report=full.lyrdb -r /tmp/full.lydrc > full.log 2>&1 || true'
+reader2_unit | KLayout mr: sin informe | KLayout full: sin informe
+  cd /work
+  klayout -b -rd input=/in.gds -rd top_cell=$T -rd report=mr.lyrdb -rd feol=true -rd beol=true -rd offgrid=true -r /pdk/libs.tech/klayout/drc/sky130A_mr.drc > mr.log 2>&1 || true
+  sed "s/^FEOL    = false/FEOL    = true/" /pdk/libs.tech/klayout/drc/sky130A.lydrc > /tmp/full.lydrc
+  klayout -b -rd input=/in.gds -rd topcell=$T -rd report=full.lyrdb -r /tmp/full.lydrc > full.log 2>&1 || true'
+reader2_macro | KLayout mr: sin informe | KLayout full: sin informe
+  cd /work
+  klayout -b -rd input=/in.gds -rd top_cell=$T -rd report=mr.lyrdb -rd feol=true -rd beol=true -rd offgrid=true -r /pdk/libs.tech/klayout/drc/sky130A_mr.drc > mr.log 2>&1 || true
+  sed "s/^FEOL    = false/FEOL    = true/" /pdk/libs.tech/klayout/drc/sky130A.lydrc > /tmp/full.lydrc
+  klayout -b -rd input=/in.gds -rd topcell=$T -rd report=full.lyrdb -r /tmp/full.lydrc > full.log 2>&1 || true'
+tt_um_misfit34 | KLayout mr: sin informe | KLayout full: sin informe

@@ -1,0 +1,8 @@
+  cd /work/misfit35; MK=$(cocotb-config --makefiles)/Makefile.sim; export PYTHONPATH=/work/misfit33/test
+  S="SIM=icarus TOPLEVEL_LANG=verilog COCOTB_HDL_TIMEUNIT=1ns COCOTB_HDL_TIMEPRECISION=1ps TOPLEVEL=tb_misfit33 MODULE=test_reader2,test_gl"
+  V="/pdk/libs.ref/sky130_fd_sc_hd/verilog/primitives.v /pdk/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v /nl.v /work/reader2/reader2_slot.v /work/reader2/reader2_loop_model.v /work/misfit35/tb_gl.v"
+  rm -rf sim_build results.xml; make -f $MK $S VERILOG_SOURCES="$V" COMPILE_ARGS="-DFUNCTIONAL -DUNIT_DELAY=#1 -DSIM" > gl.txt 2>&1 || true
+  rm -rf sim_build results.xml; make -f $MK $S VERILOG_SOURCES="$V" COMPILE_ARGS="-DFUNCTIONAL -DUNIT_DELAY=#1 -DSIM -DMUTGL" > gl_mut.txt 2>&1 || true
+  rm -rf sim_build results.xml __pycache__'
+gl: TESTS=6 PASS=6 FAIL=0 SKIP=0
+gl_mut: TESTS=6 PASS=5 FAIL=1 SKIP=0
