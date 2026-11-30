@@ -1,0 +1,28 @@
+dt tt 27 k = 4 {'dt': 0.0}: T*f = 24.199, q = 3.459 fC, frente a la referencia +2.07 %, sano True
+dt tt 27 k = 4 {'dt': 2e-10}: T*f = 24.702, q = 3.388 fC, frente a la referencia -0.01 %, sano True
+dt tt 27 k = 4 {'dt': 5e-10}: T*f = 24.700, q = 3.389 fC, frente a la referencia +0.00 %, sano True
+dt tt 27 k = 4 {'dt': 2e-09}: T*f = 24.800, q = 3.375 fC, frente a la referencia -0.40 %, sano True
+dt tt 27 k = 4 {'dt': 4e-09}: T*f = 24.702, q = 3.388 fC, frente a la referencia -0.01 %, sano True
+dt ff -40 k = 4 {'dt': 2e-10}: T*f = 28.200, q = 3.163 fC, frente a la referencia +0.35 %, sano True
+dt ff -40 k = 4 {'dt': 4e-09}: T*f = 28.201, q = 3.163 fC, frente a la referencia +0.35 %, sano True
+dt ss 85 k = 4 {'dt': 2e-10}: T*f = 25.500, q = 3.756 fC, frente a la referencia -0.00 %, sano True
+dt ss 85 k = 4 {'dt': 4e-09}: T*f = 25.500, q = 3.756 fC, frente a la referencia -0.00 %, sano True
+ed tt 27 k = 4 {'e': 3e-10}: T*f = 25.001, q = 3.348 fC, frente a la referencia -1.20 %, sano True
+ed tt 27 k = 4 {'e': 1e-09}: T*f = 25.202, q = 3.321 fC, frente a la referencia -1.99 %, sano True
+sk tt 27 k = 4 {'sk': 2e-10}: T*f = 24.000, q = 3.488 fC, frente a la referencia +2.92 %, sano True
+sk tt 27 k = 4 {'sk': -2e-10}: T*f = 25.300, q = 3.308 fC, frente a la referencia -2.37 %, sano True
+gen tt 27 k = 4 {'modo': 'gen'}: T*f = 24.201, q = 3.459 fC, frente a la referencia +2.06 %, sano True; tiempos muertos a 0,9 V: 0.516 ns, 0.541 ns; p1b tras p1: 76 ps; regular True, contador True
+gen ff -40 k = 4 {'modo': 'gen'}: T*f = 27.700, q = 3.220 fC, frente a la referencia +2.17 %, sano True; tiempos muertos a 0,9 V: 0.411 ns, 0.432 ns; p1b tras p1: 60 ps; regular True, contador True
+gen ss 85 k = 4 {'modo': 'gen'}: T*f = 25.002, q = 3.831 fC, frente a la referencia +1.99 %, sano True; tiempos muertos a 0,9 V: 0.747 ns, 0.780 ns; p1b tras p1: 108 ps; regular True, contador True
+gen ff 85 k = 4 {'modo': 'gen'}: T*f = 24.000, q = 3.399 fC, frente a la referencia +2.50 %, sano True; tiempos muertos a 0,9 V: 0.388 ns, 0.405 ns; p1b tras p1: 55 ps; regular True, contador True
+gen tt 27 k = 0 {'modo': 'gen'}: T*f = 24.299, q = 3.448 fC, frente a la referencia +2.08 %, sano True; tiempos muertos a 0,9 V: 0.516 ns, 0.541 ns; p1b tras p1: 76 ps; regular True, contador True
+gen ss 85 k = 0 {'modo': 'gen'}: T*f = 25.395, q = 3.784 fC, frente a la referencia +0.95 %, sano True; tiempos muertos a 0,9 V: 0.747 ns, 0.780 ns; p1b tras p1: 108 ps; regular True, contador True
+
+## Veredictos
+T1 (tiempo muerto 0,5 / 2 / 4 ns a tt 27: q dentro de +-1 % de la referencia): cumplida: +0.00, -0.40, -0.01
+T2 (tiempo muerto 0,2 ns en tres esquinas: +-2 %; 4 ns a ff -40 y ss 85: +-1 %): cumplida: -0.01, +0.35, -0.00 | +0.35, -0.00
+T3 (flancos de 0,3 y 1,0 ns: +-2 %): cumplida: -1.20, -1.99
+T4 (p1b desplazada +-0,2 ns: +-1,5 %): FALSA: +2.92, -2.37
+T5 (generador de celdas, 6 decks: sanos, regulares, contador bien, los dos tiempos muertos >= 0,15 ns, q dentro de +-3 %): cumplida: +2.06, +2.17, +1.99, +2.50, +2.08, +0.95
+T6 (testigo, sin tiempo muerto: q +1,5..+6 %): cumplida: +2.07 %
+tanda valida
