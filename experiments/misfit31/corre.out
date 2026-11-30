@@ -1,0 +1,58 @@
+inicio 2026-11-29 20:38:59 EST
+  empieza c/bajo_ff-40_k0/ 20:38:59
+  empieza c/bajo_ff-40_k4/ 20:38:59
+  empieza c/bajo_ff-40_k8/ 20:38:59
+  empieza c/bajo_ff85_k0/ 20:38:59
+  acaba   c/bajo_ff-40_k4/ 20:54:07 salida 0
+  empieza c/bajo_ff85_k4/ 20:54:07
+  acaba   c/bajo_ff-40_k0/ 20:54:32 salida 0
+  empieza c/bajo_ff85_k8/ 20:54:32
+  acaba   c/bajo_ff85_k0/ 20:55:06 salida 0
+  empieza c/bajo_ss85_k0/ 20:55:06
+  acaba   c/bajo_ff-40_k8/ 21:04:36 salida 0
+  empieza c/bajo_ss85_k4/ 21:04:36
+  acaba   c/bajo_ss85_k0/ 21:18:08 salida 0
+  empieza c/bajo_ss85_k8/ 21:18:08
+  acaba   c/bajo_ff85_k4/ 21:18:36 salida 0
+  empieza c/bajo_tt27_k0/ 21:18:36
+  acaba   c/bajo_ff85_k8/ 21:24:09 salida 0
+  empieza c/bajo_tt27_k4/ 21:24:09
+  acaba   c/bajo_ss85_k4/ 21:26:21 salida 0
+  empieza c/bajo_tt27_k8/ 21:26:21
+  acaba   c/bajo_tt27_k0/ 21:34:25 salida 0
+  empieza fn/bajo_ff-40_k0/ 21:34:25
+  acaba   c/bajo_ss85_k8/ 21:38:56 salida 0
+  empieza fn/bajo_ff-40_k4/ 21:38:56
+  acaba   c/bajo_tt27_k4/ 21:39:41 salida 0
+  empieza fn/bajo_ff-40_k8/ 21:39:41
+  acaba   c/bajo_tt27_k8/ 21:47:03 salida 0
+  empieza fn/bajo_ff85_k0/ 21:47:03
+  acaba   fn/bajo_ff-40_k0/ 22:06:27 salida 0
+  empieza fn/bajo_ff85_k4/ 22:06:27
+  acaba   fn/bajo_ff-40_k4/ 22:16:16 salida 0
+  empieza fn/bajo_ff85_k8/ 22:16:16
+  acaba   fn/bajo_ff85_k0/ 22:18:37 salida 0
+  empieza fn/bajo_ss85_k0/ 22:18:37
+  acaba   fn/bajo_ff-40_k8/ 22:40:11 salida 0
+  empieza fn/bajo_ss85_k4/ 22:40:11
+  acaba   fn/bajo_ff85_k4/ 22:49:42 salida 0
+  empieza fn/bajo_ss85_k8/ 22:49:42
+  acaba   fn/bajo_ss85_k0/ 23:05:16 salida 0
+  empieza fn/bajo_tt27_k0/ 23:05:16
+  acaba   fn/bajo_ss85_k4/ 23:32:10 salida 0
+  empieza fn/bajo_tt27_k4/ 23:32:10
+  acaba   fn/bajo_ff85_k8/ 23:32:15 salida 0
+  empieza fn/bajo_tt27_k8/ 23:32:15
+  acaba   fn/bajo_tt27_k0/ 23:52:53 salida 0
+  empieza idle/bajo_ff-40_k0/ 23:52:53
+  acaba   idle/bajo_ff-40_k0/ 00:01:58 salida 0
+  empieza idle/bajo_ff85_k0/ 00:01:58
+  acaba   fn/bajo_ss85_k8/ 00:02:49 salida 0
+  empieza idle/bajo_ss85_k0/ 00:02:49
+  acaba   idle/bajo_ff85_k0/ 00:10:13 salida 0
+  empieza idle/bajo_tt27_k0/ 00:10:13
+  acaba   idle/bajo_ss85_k0/ 00:10:26 salida 0
+  acaba   idle/bajo_tt27_k0/ 00:16:52 salida 0
+  acaba   fn/bajo_tt27_k4/ 00:17:11 salida 0
+  acaba   fn/bajo_tt27_k8/ 00:23:48 salida 0
+fin 2026-11-30 00:23:48 EST
