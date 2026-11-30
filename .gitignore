@@ -103,3 +103,8 @@ experiments/misfit32/**/ondas.txt
 experiments/misfit34/explora/tile_*/
 experiments/misfit34/tile_*/
 experiments/misfit35/kl_*/*.lyrdb
+experiments/misfit36/explora/tile_*/
+experiments/misfit36/explora/mc_*/
+experiments/misfit36/tile_*/
+experiments/misfit36/macro_*/
+experiments/misfit36/kl_*/*.lyrdb

@@ -263,3 +263,11 @@ experiments/misfit35/kl_macro_p1/mr.log | MISFIT-35 first run: KLayout ran the d
 experiments/misfit35/kl_macro_p1/full.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
 experiments/misfit35/kl_tesela_p1/mr.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
 experiments/misfit35/kl_tesela_p1/full.log | MISFIT-35 first run: KLayout ran the deck but could not write its report (my script gave a relative path); kept as it came out, rerun under amendment 1
+experiments/misfit36/explora/harden_dev_cts.log | MISFIT-36 development: clock-tree synthesis crashed (signal 11) with the clock net used as data; the cause of the XOR-of-two-flops change, kept as it came out
+experiments/misfit36/explora/harden_dev_r36.log | MISFIT-36 development, 36 rows: the detailed placer fails (DPL-0036); kept as it came out
+experiments/misfit36/explora/harden_dev_r40_sin_sdc.log | MISFIT-36 development, 40 rows with the default timing constraints: closes physically with 12 setup violations on the phase lines, the cause of core.sdc; kept as it came out
+experiments/misfit36/explora/harden_dev2_r36.log | MISFIT-36 development, 36 rows with core.sdc: the detailed placer fails (DPL-0036); kept as it came out
+experiments/misfit36/explora/harden_dev2_r40.log | MISFIT-36 development, 40 rows with core.sdc: closes clean; the flagged lines are flow warnings and informational checker lines
+experiments/misfit36/harden_r36.log | MISFIT-36 official run, 36 rows: the detailed placer fails (DPL-0036), as predicted (W2)
+experiments/misfit36/harden_r40.log | MISFIT-36 official run, 40 rows (m36.txt gives the verdict); the flagged lines are flow warnings and informational checker lines
+experiments/misfit36/precheck.log | MISFIT-36, Tiny Tapeout precheck log (precheck_results.md gives the verdict); the flagged line is the summary "0 total error(s)"
